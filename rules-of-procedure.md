@@ -109,6 +109,8 @@ The Vice Presidents shall be elected at-large by STV (Meek method), with ballot 
 ## Auditor Elections {#auditor-elections}
 For the election of auditors, the ballot can be filled with one or two names. Each name will count as one vote. It is not possible to give more than one vote to one candidate on each ballot. The two candidates who received the highest number of votes shall be elected auditors. In case of resignation of an auditor, the next person on the last auditor election results list sorted on highest number of votes will replace the vacancy.
 
+If no person remains on the last auditor election results list, or if every remaining person declines or is ineligible, the vacancy shall be filled at the next General Assembly by a by-election following the procedure in this Article. The elected auditor shall fill the remainder of the original term.
+
 ## Advisory Council Appointments {#ac-appointments}
 Advisory Council members will be appointed by the General Assembly through a simple majority vote.
 

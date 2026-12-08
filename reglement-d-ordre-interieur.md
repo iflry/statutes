@@ -106,6 +106,8 @@ Les Vice-présidents sont élus au scrutin plurinominal à vote unique transfér
 ## Élection des vérificateurs aux comptes {#auditor-elections}
 Pour l'élection des vérificateurs aux comptes, le bulletin peut comporter un ou deux noms. Chaque nom compte pour une voix. Il n'est pas possible d'attribuer plus d'une voix à un même candidat sur un même bulletin. Les deux candidats ayant obtenu le plus grand nombre de voix sont élus vérificateurs aux comptes. En cas de démission d'un vérificateur aux comptes, la personne suivante sur la liste des résultats de la dernière élection des vérificateurs aux comptes, classée par nombre de voix décroissant, pourvoit à la vacance.
 
+Si plus aucune personne ne figure sur la liste des résultats de la dernière élection des vérificateurs aux comptes, ou si toutes les personnes restantes déclinent ou sont inéligibles, la vacance est pourvue lors de la prochaine Assemblée générale par une élection partielle selon la procédure prévue au présent article. Le vérificateur aux comptes élu achève la durée restante du mandat initial.
+
 ## Nominations au Conseil consultatif {#ac-appointments}
 Les membres du Conseil consultatif sont nommés par l'Assemblée générale par un vote à la majorité simple.
 

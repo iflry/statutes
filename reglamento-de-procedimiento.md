@@ -106,6 +106,8 @@ Los Vicepresidentes se elegirán en una única circunscripción mediante voto ú
 ## Elección de los auditores {#auditor-elections}
 Para la elección de los auditores, la papeleta puede incluir uno o dos nombres. Cada nombre contará como un voto. No es posible dar más de un voto a un mismo candidato en cada papeleta. Los dos candidatos que obtengan el mayor número de votos serán elegidos auditores. En caso de dimisión de un auditor, la siguiente persona en la lista de resultados de la última elección de auditores, ordenada por mayor número de votos, cubrirá la vacante.
 
+Si no queda ninguna persona en la lista de resultados de la última elección de auditores, o si todas las personas restantes declinan o no son elegibles, la vacante se cubrirá en la próxima Asamblea General mediante una elección parcial conforme al procedimiento establecido en el presente artículo. El auditor elegido completará el resto del mandato original.
+
 ## Nombramientos al Consejo Asesor {#ac-appointments}
 Los miembros del Consejo Asesor serán nombrados por la Asamblea General mediante votación por mayoría simple.
 
