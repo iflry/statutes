@@ -321,7 +321,7 @@ El Defensor no estará obligado a revelar la identidad de las personas denuncian
 
 ## Composición
 
-El Comité de Disciplina y Arbitraje estará compuesto por tres miembros, aprobados por la Asamblea General para un mandato de dos años.
+El Comité de Disciplina y Arbitraje estará compuesto por tres miembros, aprobados por la Asamblea General para un mandato de dos años y no podrán ejercer más de dos mandatos consecutivos.
 
 ## Vacantes
 
