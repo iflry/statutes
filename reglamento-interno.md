@@ -179,7 +179,7 @@ Los miembros del Bureau recién elegidos deben comunicar sus áreas de responsab
 Los puntos (a) a (g) ofrecen una visión general de lo que pueden abarcar las responsabilidades de los Vicepresidentes. El objetivo general es asignar a cada Vicepresidente una cartera clara. La cartera oficial de cada Vicepresidente se concretará durante la primera reunión del Bureau.
 
 ## Mandato {#bureau-term}
-El Presidente, el Secretario General y el Tesorero se eligen por un período de dos años, hasta la Asamblea General correspondiente. Los cuatro Vicepresidentes se eligen por un período de un año, hasta la Asamblea General correspondiente. Ello sin perjuicio del derecho de la Asamblea General a cuestionar al Bureau y a obligar a dimitir a miembros del Bureau.
+El Presidente, el Secretario General y el Tesorero se eligen por un período de dos años, hasta la Asamblea General correspondiente. Hasta cuatro Vicepresidentes se eligen por un período de un año, hasta la Asamblea General correspondiente. Ello sin perjuicio del derecho de la Asamblea General a cuestionar al Bureau y a obligar a dimitir a miembros del Bureau.
 
 Las elecciones se celebrarán en la primera Asamblea General del ejercicio financiero correspondiente al final del mandato de los miembros del Bureau. La convocatoria de elecciones se realizará junto con la convocatoria de la Asamblea General. En caso de dimisión de un miembro del Bureau, el Bureau tiene la facultad de nombrar un sustituto sin derecho a voto hasta la siguiente Asamblea General, siempre que no haya ninguna reunión de la Asamblea General en los 30 días siguientes.
 
