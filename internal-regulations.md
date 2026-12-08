@@ -123,7 +123,7 @@ A request for voluntary resignation by a member organisation needs to be filed w
 
 A motion to expel a member can be submitted by the Bureau or two full members and needs to be submitted four weeks prior to the start of the General Assembly. Such a motion can be submitted if the targeted member organisation is suspected of breaching any of the membership obligations.
 
-Members need to be informed about this motion three weeks prior to the start of the statutory event. The Bureau is required to put forward a motion confirming the expulsion of any member which has retained candidate membership status for four years.
+Members need to be informed about this motion three weeks prior to the start of the statutory event.
 
 The expulsion from the association is to be decided by a two-thirds majority of those present and voting at the General Assembly. Members that are no longer part of the association have no rights to the financial assets. An individual member can terminate their membership by simple written declaration to the Office or Individual Members Group Chair.
 

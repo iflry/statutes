@@ -118,7 +118,7 @@ Une demande de démission volontaire d'une organisation membre doit être dépos
 
 Une motion d'exclusion d'un membre peut être introduite par le Bureau ou par deux membres effectifs et doit être soumise quatre semaines avant le début de l'Assemblée générale. Une telle motion peut être introduite si l'organisation membre visée est soupçonnée d'avoir manqué à l'une des obligations des membres.
 
-Les membres doivent être informés de cette motion trois semaines avant le début de l'événement statutaire. Le Bureau est tenu de présenter une motion confirmant l'exclusion de tout membre ayant conservé le statut de membre candidat pendant quatre ans.
+Les membres doivent être informés de cette motion trois semaines avant le début de l'événement statutaire.
 
 L'exclusion de l'association est décidée à la majorité des deux tiers des membres présents et votants à l'Assemblée générale. Les membres qui ne font plus partie de l'association n'ont aucun droit sur les actifs financiers. Un membre individuel peut mettre fin à son adhésion par simple déclaration écrite adressée au Secrétariat ou au Président du Groupe des membres individuels.
 
