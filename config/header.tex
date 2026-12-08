@@ -125,13 +125,26 @@
 \newif\ifinlist
 \inlistfalse
 
-% Redefine \section and \subsection to set the flag
+% Flag to stop paragraph numbering once an unnumbered section (e.g. an annex) starts
+\newif\ifnoparnum
+\noparnumfalse
+
+% Redefine \section and \subsection to set the flag; starred (unnumbered) variants
+% switch off paragraph numbering for the rest of the document
+\makeatletter
 \let\oldsection\section
-\renewcommand{\section}[1]{\setcounter{parcount}{0} \insectiontrue\oldsection{#1}\insectionfalse}
+\renewcommand{\section}{\@ifstar{\starredsection}{\plainsection}}
+\newcommand{\plainsection}[1]{\setcounter{parcount}{0} \insectiontrue\oldsection{#1}\insectionfalse}
+\newcommand{\starredsection}[1]{\global\noparnumtrue \insectiontrue\oldsection*{#1}\insectionfalse}
 \let\oldsubsection\subsection
-\renewcommand{\subsection}[1]{\setcounter{parcount}{0} \insectiontrue\oldsubsection{#1}\insectionfalse}
+\renewcommand{\subsection}{\@ifstar{\starredsubsection}{\plainsubsection}}
+\newcommand{\plainsubsection}[1]{\setcounter{parcount}{0} \insectiontrue\oldsubsection{#1}\insectionfalse}
+\newcommand{\starredsubsection}[1]{\global\noparnumtrue \insectiontrue\oldsubsection*{#1}\insectionfalse}
 \let\oldsubsubsection\subsubsection
-\renewcommand{\subsubsection}[1]{\setcounter{parcount}{0} \insectiontrue\oldsubsubsection{#1}\insectionfalse}
+\renewcommand{\subsubsection}{\@ifstar{\starredsubsubsection}{\plainsubsubsection}}
+\newcommand{\plainsubsubsection}[1]{\setcounter{parcount}{0} \insectiontrue\oldsubsubsection{#1}\insectionfalse}
+\newcommand{\starredsubsubsection}[1]{\global\noparnumtrue \insectiontrue\oldsubsubsection*{#1}\insectionfalse}
+\makeatother
 
 % Redefine lists to avoid paragraph counting inside them
 \let\olditemize\itemize
@@ -160,6 +173,9 @@
   \setcounter{parcount}{0}%
   \setcounter{listcounter}{0}%
   \oldep{\the\everypar%
+    \ifnoparnum
+      % No paragraph numbers in unnumbered sections (annexes)
+    \else
     \ifinsection
       \setcounter{listcounter}{0}
     \else
@@ -178,6 +194,7 @@
         \makebox[0pt]{\tiny \getCurrentSectionNumber-\theparcount \normalsize}%
         \tabto*{\TabPrevPos}%
       \fi
+    \fi
     \fi
     }%
   \par}{\global\let\everypar\oldep\par}
