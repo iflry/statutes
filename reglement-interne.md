@@ -80,7 +80,7 @@ Pour pouvoir prétendre au statut de membre associé, une organisation doit :
 ### Membre observateur
 Pour pouvoir prétendre au statut de membre observateur, une organisation doit :
 
-(a) être une organisation nationale de jeunesse, ou une organisation infranationale de jeunesse qui ne fait pas partie d'une organisation nationale ;
+(a) être une organisation de jeunesse ou d'étudiants, qu'elle soit nationale, infranationale ou internationale, ou ne pas remplir les critères d'adhésion en tant que membre effectif, associé ou régional prévus à l'article 5.2 des Statuts ;
 (b) ne pas être membre d'une autre organisation politique pan-internationale fondée sur des idées contraires à celles du Manifeste ;
 (c) être organisée démocratiquement ;
 (d) avoir participé à au moins un événement de l'IFLRY avant d'introduire la demande ; aux fins de la définition d'un tel événement, un séminaire lié à une Assemblée générale est considéré comme le même événement ; par conséquent, la demande ne peut être introduite lors de cette Assemblée générale ;

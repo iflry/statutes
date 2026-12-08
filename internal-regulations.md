@@ -84,7 +84,7 @@ Bureau member or an appointee of the Bureau prior to their application being dis
 ### Observer membership
 To qualify for observer membership, an organisation must:
 
-(a) The organisation is a national youth organisation, or a sub-national youth organisation that is not part of a national organisation;
+(a) The organisation is a youth or student organisation, whether national, sub-national, or international in scope, or that does not meet the criteria for full, associate or regional membership following Statutes Article 5.2;
 (b) The organisation is not a member of any other pan-international political organisation that is based on ideas contrary to the ideas of the Manifesto;
 (c) It must be democratically organised;
 (d) It must have attended at least one IFLRY event prior to making the application; for purpose of defining such an event, a seminar linked to a General Assembly is to be considered the same event; therefore, the application cannot be made at that General Assembly;
