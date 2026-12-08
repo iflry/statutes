@@ -160,7 +160,7 @@ Seuls les amendements soumis 24 heures avant l'ouverture de la réunion, ou avan
 
 Les amendements secondaires peuvent être traités séance tenante si la Commission permanente concernée l'accepte à la majorité simple.
 
-# Commissions permanentes
+# Commissions permanentes {#ga-standing-committees}
 
 Les Commissions permanentes se réunissent lors de chaque Assemblée générale et émettent une recommandation sur les propositions à l'intention de l'AG. Chaque Commission se compose d'un délégué de chaque organisation membre effective et associée, choisi selon les procédures propres à chaque organisation. Le Bureau est représenté au sein de chaque Commission permanente sans droit de vote.
 
@@ -170,19 +170,19 @@ Au sein de chaque Commission permanente, les organisations membres disposent d'u
 
 Le Bureau nomme, sous réserve de confirmation par l'Assemblée générale, un président (les présidents de séance du congrès, sauf indication contraire) et un secrétaire pour chaque Commission permanente. Lors d'une Assemblée générale extraordinaire, une Commission permanente ne se réunit que si cela est explicitement prévu à l'ordre du jour.
 
-## Commission permanente des finances
+## Commission permanente des finances {#ga-standing-committee-finances}
 La Commission permanente des finances discute et examine tous les documents et amendements proposés relatifs aux finances de la Fédération avant leur examen par l'AG.
 
 Le Statut relatif aux cotisations pour chaque année à venir est proposé par le Bureau et diffusé aux organisations membres quatre semaines avant l'Assemblée générale. Il comprend la méthode de calcul des cotisations, les règles relatives aux demandes de cotisation réduite et les autres questions liées aux cotisations.
 
 La discussion interne sur les demandes financières se déroule à huis clos. Les participants à l'Assemblée générale qui représentent l'organisation membre faisant l'objet de la discussion doivent quitter la salle.
 
-## Commission permanente des adhésions
+## Commission permanente des adhésions {#ga-standing-committee-mem}
 La Commission permanente des adhésions traite les questions d'adhésion pertinentes avant leur examen par l'AG. Il peut s'agir de demandes d'adhésion, de suspensions d'adhésion, d'exclusions ou d'autres questions pertinentes.
 
 Toute question relative à la taille déclarée d'une organisation, à son budget ou à ses droits de vote est d'abord examinée par cette commission avant d'être soumise à l'AG.
 
-## Commission permanente des résolutions et du Manifeste
+## Commission permanente des résolutions et du Manifeste {#ga-standing-committee-res}
 La Commission permanente des résolutions et du Manifeste traite les modifications du Manifeste ainsi que les résolutions et les résolutions d'urgence avant leur examen par l'AG. En outre, la Commission assure de manière continue un processus d'examen et, le cas échéant, de modification du Manifeste.
 
 Les présidents de séance peuvent fixer une date limite pour les amendements secondaires aux propositions politiques. Les résolutions, les résolutions d'urgence et les amendements à ces propositions politiques sont acceptés à la majorité simple. Les modifications du Manifeste sont adoptées si elles sont acceptées par une majorité des deux tiers des membres présents et votants.
@@ -193,7 +193,7 @@ Lors du vote sur les amendements, le président de séance met normalement d'abo
 
 L'auteur d'une résolution peut la retirer à tout moment avant le vote.
 
-## Commission permanente des documents statutaires
+## Commission permanente des documents statutaires {#ga-standing-committee-rop}
 La Commission permanente des documents statutaires examine toute proposition de modification des Statuts, du Règlement d'ordre intérieur, du Règlement interne et du Code de conduite avant leur examen par l'AG. En outre, la Commission des règles propose, si nécessaire, des règles supplémentaires couvrant chaque AG, qui sont adoptées immédiatement après la constatation du quorum lors de chaque AG.
 
 # Commission pré-assemblée
@@ -216,7 +216,7 @@ Aucun appel nominal ni quorum n'est requis pour la Commission pré-assemblée.
 
 # Règles de procédure des séances {#standing-orders}
 
-## Appel nominal
+## Appel nominal {#ga-so-roll-call}
 Un appel nominal est effectué à l'ouverture de chaque session de l'AG et sur demande. Il est effectué dans l'ordre alphabétique anglais des pays en lien avec le vote en cours.
 
 Lors du premier appel nominal de l'AG, toutes les organisations membres sont appelées, indépendamment de leur intention préalable de participer, de leur situation actuelle et de leur présence ou non.
@@ -237,10 +237,10 @@ Avant le début de l'appel nominal, les éléments suivants devraient être anno
 - si les quorums requis ont été atteints ;
 - le nombre de voix nécessaires pour chaque type de majorité tel que défini à l'article 4 : Seuils de vote des Statuts.
 
-## Liste des orateurs
+## Liste des orateurs {#ga-so-speakers}
 Le président de séance peut annoncer une liste d'orateurs et, avec l'accord de l'Assemblée générale, déclarer une liste close. Le président de séance peut annoncer une durée maximale pour les interventions dans le débat.
 
-## Points de procédure
+## Points de procédure {#ga-procedural-points}
 Ce qui suit est une liste limitative des points de procédure qui peuvent être soulevés lors de l'Assemblée générale ou de ses Commissions permanentes. Ces points peuvent interrompre un orateur, ne doivent pas être appuyés, ne font pas l'objet d'un débat et ne sont pas mis aux voix.
 
 Ces points comprennent, sans s'y limiter :
@@ -251,7 +251,7 @@ Ces points comprennent, sans s'y limiter :
 
 Si le président de séance estime qu'une personne abuse de son droit de soulever des points de procédure, il devrait lui demander de s'abstenir d'en soulever jusqu'à ce que les délibérations aient progressé.
 
-## Motions de procédure
+## Motions de procédure {#ga-so-procedural-motions}
 Les motions de procédure doivent être appuyées sauf disposition contraire, ne peuvent interrompre les orateurs sauf disposition contraire, ne font pas l'objet d'un débat sauf disposition contraire et requièrent une majorité simple pour être adoptées sauf disposition contraire.
 
 L'ordre des motions de procédure comprend, sans s'y limiter :
@@ -267,7 +267,7 @@ L'ordre des motions de procédure comprend, sans s'y limiter :
 
 Si l'une de ces motions adoptées au sein d'une Commission permanente produit un effet en dehors de la Commission permanente elle-même, elle est portée à l'Assemblée générale sous forme de recommandation.
 
-# Procès-verbal
+# Procès-verbal {#ga-so-minutes}
 Les décisions de l'Assemblée générale sont consignées dans le procès-verbal et mises à la disposition des membres au plus tard 30 jours après la clôture de l'Assemblée générale. Tout nouveau document statutaire adopté par l'Assemblée générale est publié avec le procès-verbal. Le procès-verbal est signé par les deux rédacteurs du procès-verbal ou, lorsqu'un seul rédacteur du procès-verbal a été nommé, par ce rédacteur. Un vérificateur aux comptes qui était présent à l'Assemblée générale peut cosigner le procès-verbal après avoir examiné le projet.
 
 Dans le cas d'une Assemblée générale extraordinaire, aucune décision ne peut être prise sur des points ne figurant pas à l'ordre du jour.

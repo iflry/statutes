@@ -3,7 +3,7 @@ title: Règlement interne de l'International Federation of Liberal Youth
 date: Tel qu'adopté par la 58ème Assemblée générale tenue à Taipei, Taïwan, du 11 au 14 juin 2026.
 ---
 
-# Membres
+# Membres {#mem}
 
 ## Droits
 Tous les membres disposent du droit à l'information au sein de la Fédération.
@@ -98,7 +98,7 @@ Pour pouvoir prétendre au statut de membre observateur, une organisation doit :
 ### Membre individuel
 Toute personne âgée de 18 à 35 ans qui adhère globalement au Manifeste et souscrit aux objectifs de l'IFLRY peut faire partie du Groupe des membres individuels de l'IFLRY. Un membre individuel ne peut pas être déjà représenté par une organisation membre effective ou associée de l'IFLRY.
 
-## Suspension
+## Suspension {#mem-suspension}
 
 Pendant la suspension, une organisation ou un membre individuel perd ses droits mais conserve ses obligations telles que prévues par les Statuts. Les membres de la Fédération peuvent être temporairement suspendus si l'organisation membre visée est soupçonnée d'avoir manqué à l'une des obligations des membres. Une motion de suspension d'un membre peut être introduite par le Bureau ou par deux membres effectifs et doit être soumise quatre semaines avant le début de l'Assemblée générale.
 Les membres doivent être informés de cette motion trois semaines avant le début de l'événement statutaire.
@@ -107,7 +107,7 @@ La suspension de la Fédération est décidée à la majorité des deux tiers. C
 
 Un membre individuel qui n'est pas en règle financièrement est automatiquement considéré comme suspendu jusqu'à ce qu'il soit de nouveau en règle.
 
-## Fin de l'adhésion
+## Fin de l'adhésion {#mem-termination}
 
 Les membres peuvent quitter la Fédération aux conditions suivantes :
 
@@ -176,12 +176,12 @@ Les Vice-présidents sont responsables, sans s'y limiter, des domaines suivants,
 Les membres nouvellement élus du Bureau doivent communiquer leurs domaines de responsabilité aux organisations membres de l'IFLRY après la première réunion du Bureau de leur mandat.
 Les points (a) à (g) donnent un aperçu général de ce que peuvent recouvrir les responsabilités des Vice-présidents. L'objectif général est de confier à chaque Vice-président un portefeuille clair. Le portefeuille officiel de chaque Vice-président est arrêté lors de la première réunion du Bureau.
 
-## Mandat
+## Mandat {#bureau-term}
 Le Président, le Secrétaire général et le Trésorier sont élus pour une durée de deux ans, jusqu'à l'Assemblée générale correspondante. Les quatre Vice-présidents sont élus pour une durée d'un an, jusqu'à l'Assemblée générale correspondante. Ceci sans préjudice du droit de l'Assemblée générale de mettre en cause le Bureau et de contraindre des membres du Bureau à démissionner.
 
 Les élections ont lieu lors de la première Assemblée générale de l'exercice social correspondant à la fin du mandat des membres du Bureau. La convocation aux élections est donnée en même temps que la convocation à l'Assemblée générale. En cas de démission d'un membre du Bureau, le Bureau a le pouvoir de désigner un remplaçant sans droit de vote jusqu'à la prochaine Assemblée générale, pour autant qu'aucune réunion de l'Assemblée générale n'ait lieu dans les 30 jours suivants.
 
-## Obligations
+## Obligations {#bureau-obligations}
 
 ### Plan d'action {#action-plan}
 
@@ -220,7 +220,7 @@ Une suspension écarte un membre du Bureau de ses fonctions jusqu'à et y compri
 
 Si un membre du Bureau est suspendu, le poste ainsi vacant peut être pourvu par les autres membres du Bureau, selon les mêmes règles que celles applicables aux membres démissionnaires du Bureau en vertu du Règlement d'ordre intérieur.
 
-# Conseil consultatif
+# Conseil consultatif {#ac}
 Le Conseil consultatif (CC) est composé d'au moins deux et d'au plus quatre membres nommés par l'Assemblée générale pour une durée de deux ans ; ils ne peuvent exercer plus de deux mandats consécutifs.
 
 Sa fonction est de conseiller et de soutenir le Bureau, et de rendre compte à l'Assemblée générale du fonctionnement de la Fédération conjointement avec le Bureau. Le CC ne dispose d'aucun pouvoir de décision en ce qui concerne la gestion de la Fédération.
@@ -274,12 +274,12 @@ En outre, le CC peut également convoquer un vote de suspension d'un membre du C
 
 Une suspension écarte un membre du CC de ses fonctions jusqu'à et y compris la prochaine Assemblée générale. Si la suspension est maintenue, un vote de défiance à l'égard du membre suspendu est organisé conformément au Règlement d'ordre intérieur lors de la prochaine Assemblée générale. Si la motion de défiance échoue, le membre est rétabli dans ses fonctions. Si la motion de défiance est adoptée, un remplaçant est nommé par l'Assemblée générale conformément au Règlement d'ordre intérieur.
 
-# Vérificateurs aux comptes
+# Vérificateurs aux comptes {#auditors}
 Il y a deux vérificateurs aux comptes, élus lors d'une Assemblée générale pour une durée de deux ans. Ils sont chargés d'examiner les comptes et les finances générales de la Fédération et d'évaluer la manière dont le Bureau a exécuté les décisions prises par l'Assemblée générale. Ils produisent au moins une fois par an un rapport qui est présenté à l'Assemblée générale.
 
 Il incombe aux vérificateurs aux comptes de mettre leur rapport annuel à la disposition des organisations membres une fois par an, deux semaines avant la tenue de l'Assemblée générale.
 
-# Médiateur
+# Médiateur {#ombudsperson}
 Le Médiateur suit tout cas de désaccord ou de conflit, de mauvais traitement, ou d'abus de pouvoir et d'autorité au sein de toute partie de la Fédération. Le rôle du Médiateur est soumis à des règles strictes de confidentialité et doit être exercé avec une intégrité et une impartialité totales, dans le respect des garanties procédurales, de la dignité et des valeurs libérales.
 
 Le Médiateur agit en tant que gardien de la protection des intérêts de la Fédération et de toutes les personnes qui lui sont associées dans les activités quotidiennes du Bureau, du Secrétariat et des vérificateurs aux comptes (ainsi que des organes non statutaires, tels que les responsables de programme), et sert d'instance indépendante de négociation et de médiation.
@@ -315,7 +315,7 @@ Le Médiateur est tenu à une stricte confidentialité. Le Médiateur ne peut di
 
 Le Médiateur n'est pas tenu de divulguer l'identité des personnes à l'origine d'un signalement, sauf lorsque cela est requis au titre du paragraphe (c) ou avec le consentement explicite prévu au paragraphe (d). Lorsqu'une divulgation obligatoire au titre du paragraphe (c) est requise, le Médiateur informe, dans la mesure du possible, la personne concernée avant la divulgation.
 
-# Comité de discipline et d'arbitrage
+# Comité de discipline et d'arbitrage {#cod}
 
 ## Composition
 

@@ -163,7 +163,7 @@ Only amendments that are submitted 24 hours prior to the opening of the meeting,
 
 Secondary amendments can be dealt with on the spot, if the respective Standing Committee agrees by simple majority.
 
-# Standing Committees
+# Standing Committees {#ga-standing-committees}
 
 Standing Committees will meet at each General Assembly and give a recommendation on proposals to the GA. Each Committee shall consist of one delegate from each full and associate member organisation, selected pursuant to each organisation’s own procedures. The Bureau shall be represented at each Standing Committee in a non-voting capacity.
 
@@ -174,7 +174,7 @@ In each Standing Committee, the member organisations have one vote each, and onl
 
 The Bureau shall appoint, subject to confirmation by the General Assembly, a Chair (the congress Chairs, unless otherwise stated) and Secretary for each Standing Committee. At an Extraordinary General Assembly, a Standing Committee shall not convene unless explicitly stated on the agenda.
 
-## Standing Committee on Finances 
+## Standing Committee on Finances {#ga-standing-committee-finances}
 The Standing Committee on Finances shall discuss and review any proposed documents and amendments dealing with the finances of the Federation prior to their consideration by the
 GA.
 
@@ -182,12 +182,12 @@ The Membership Fee Statute for each upcoming year shall be proposed by the Burea
 
 The internal discussion on financial applications is dealt with in closed session. Participants from the General Assembly who represent the member organisation being discussed, have to leave the room.
 
-## Standing Committee on Membership 
+## Standing Committee on Membership {#ga-standing-committee-mem}
 The Standing Committee on Membership shall deal with the relevant membership issues prior to their consideration by the GA. This may be membership applications, membership suspensions, membership expulsion, or other relevant issues.
 
 Any issues relating to the reported organisation size, budget or voting rights shall be first reviewed by this committee before being considered by the GA.
 
-## Standing Committee on Resolutions and Manifesto
+## Standing Committee on Resolutions and Manifesto {#ga-standing-committee-res}
 The Standing Committee on Resolutions and Manifesto shall deal with amendments to the Manifesto as well as Resolutions and Urgency Resolutions, prior to their consideration by the GA. In addition, the Committee shall on an ongoing basis provide a process for reviewing and if necessary, amending the Manifesto.
 
 The Chairs may decide upon a deadline for secondary amendments to the political proposals. Resolutions, urgency resolutions and amendments to those political proposals will be accepted by a simple majority. Amendments to the Manifesto will be adopted if accepted by a two-thirds majority of those present and voting.
@@ -198,7 +198,7 @@ In voting on amendments, the chair shall normally first hold a vote on the amend
 
 The proposer of a resolution may withdraw the resolution at any time before the vote takes place.
 
-## Standing Committee on Statutory Documents 
+## Standing Committee on Statutory Documents {#ga-standing-committee-rop}
 The Standing Committee on Statutory Documents shall review any proposed amendments to the Statutes, Rules of Procedure, Internal Regulations, Code of Conduct prior to their consideration by the GA. In addition, the Committee on Rules shall propose additional rules as necessary covering each GA which shall be adopted immediately following the determination of a quorum at each GA.
 
 # Pre-Assembly Committee
@@ -221,7 +221,7 @@ No roll call or quorum is required for the Pre-Assembly Committee.
 
 # Standing Orders {#standing-orders}
 
-## Roll Call
+## Roll Call {#ga-so-roll-call}
 A roll call shall be taken at the opening of each GA session and if requested. It shall be taken in the English alphabetical order of countries in connection with the vote being undertaken.
 
 During the first roll call of the GA, all Member Organisations shall be called regardless of their prior intent to participate, their current standing and whether they are present or not.
@@ -242,10 +242,10 @@ At the end of the roll call, the following should be announced:
 - Whether the required quorums have been reached;
 - The number of votes needed for each type of majority as defined in Article 4: Voting Thresholds of the Statutes.
 
-## List of Speakers
+## List of Speakers {#ga-so-speakers}
 The chairperson may announce a list of speakers and with the consent of the General Assembly declare a list closed. The chairperson may announce a maximum time limit for contributions to the debate.
 
-## Procedural Points 
+## Procedural Points {#ga-procedural-points}
 The following is a limited list of Procedural Points that can be made during the General Assembly or its Standing Committees. These points can interrupt a speaker, are not required to be seconded, are not brought up for debate, and are not put to a vote.
 
 These points shall include but not be limited to:
@@ -256,7 +256,7 @@ These points shall include but not be limited to:
 
 If the Chair deems an individual to be abusing their right to raise Procedural Points, the Chair should ask the individual to refrain from raising them until proceedings have moved on.
 
-## Procedural Motions 
+## Procedural Motions {#ga-so-procedural-motions}
 Procedural Motions are required to be seconded unless otherwise stated, cannot interrupt speakers unless otherwise stated, will not be debated on unless otherwise stated, and shall require a simple majority to pass unless otherwise stated.
 
 The order of Procedural Motions shall include but not be limited to:
@@ -273,7 +273,7 @@ The order of Procedural Motions shall include but not be limited to:
 Should any of these motions passed during a Standing Committee have an effect external to the Standing Committee itself, it shall be brought as a recommendation to the General
 Assembly.
 
-# Minutes
+# Minutes {#ga-so-minutes}
 The decisions of the General Assembly shall be entered in the minutes and will be made available to the members no later than 30 days following the adjournment of the General Assembly. Any new statutory documents adopted by the General Assembly shall be published together with the minutes. The minutes shall be signed by the two minute takers, or where only one minute taker was appointed, by that minute taker. An auditor who was present at the General Assembly may co-sign the minutes after reviewing the draft.
 
 In the case of an Extraordinary General Assembly, no decisions on items not mentioned on the agenda can be taken.

@@ -3,7 +3,7 @@ title: Reglamento Interno de la International Federation of Liberal Youth
 date: Tal como fue adoptado por la 58ª Asamblea General celebrada en Taipéi, Taiwán, del 11 al 14 de junio de 2026.
 ---
 
-# Miembros
+# Miembros {#mem}
 
 ## Derechos
 Todos los miembros tienen derecho a la información dentro de la Federación.
@@ -98,7 +98,7 @@ Para optar a la membresía observadora, una organización debe:
 ### Miembro Individual
 Toda persona de entre 18 y 35 años que comparta en términos generales el Manifiesto y esté de acuerdo con los fines de IFLRY puede formar parte del Grupo de Miembros Individuales de IFLRY. Un miembro individual no puede estar ya representado por una organización Miembro de Pleno Derecho o Asociado de IFLRY.
 
-## Suspensión
+## Suspensión {#mem-suspension}
 
 Durante la suspensión, una organización o un miembro individual perderá sus derechos pero conservará sus obligaciones según lo establecido en los Estatutos. Los miembros de la Federación pueden ser suspendidos temporalmente si se sospecha que la organización miembro en cuestión ha incumplido alguna de las obligaciones de los miembros. Una moción de suspensión de un miembro puede ser presentada por el Bureau o por dos miembros de pleno derecho y debe presentarse cuatro semanas antes del inicio de la Asamblea General.
 Los miembros deben ser informados de esta moción tres semanas antes del inicio del evento estatutario.
@@ -107,7 +107,7 @@ La suspensión de la Federación se decidirá por mayoría de dos tercios. Cada 
 
 Un miembro individual que no esté al corriente de sus obligaciones financieras se considera automáticamente suspendido hasta que vuelva a estar al corriente.
 
-## Terminación
+## Terminación {#mem-termination}
 
 Los miembros pueden abandonar la Federación en las siguientes condiciones:
 
@@ -176,12 +176,12 @@ Los Vicepresidentes son responsables, entre otras, de las siguientes responsabil
 Los miembros del Bureau recién elegidos deben comunicar sus áreas de responsabilidad a las organizaciones miembros de IFLRY tras la primera reunión del Bureau de su mandato.
 Los puntos (a) a (g) ofrecen una visión general de lo que pueden abarcar las responsabilidades de los Vicepresidentes. El objetivo general es asignar a cada Vicepresidente una cartera clara. La cartera oficial de cada Vicepresidente se concretará durante la primera reunión del Bureau.
 
-## Mandato
+## Mandato {#bureau-term}
 El Presidente, el Secretario General y el Tesorero se eligen por un período de dos años, hasta la Asamblea General correspondiente. Los cuatro Vicepresidentes se eligen por un período de un año, hasta la Asamblea General correspondiente. Ello sin perjuicio del derecho de la Asamblea General a cuestionar al Bureau y a obligar a dimitir a miembros del Bureau.
 
 Las elecciones se celebrarán en la primera Asamblea General del ejercicio financiero correspondiente al final del mandato de los miembros del Bureau. La convocatoria de elecciones se realizará junto con la convocatoria de la Asamblea General. En caso de dimisión de un miembro del Bureau, el Bureau tiene la facultad de nombrar un sustituto sin derecho a voto hasta la siguiente Asamblea General, siempre que no haya ninguna reunión de la Asamblea General en los 30 días siguientes.
 
-## Obligaciones
+## Obligaciones {#bureau-obligations}
 
 ### Plan de Acción {#action-plan}
 
@@ -220,7 +220,7 @@ Una suspensión aparta a un miembro del Bureau de su cargo hasta la siguiente As
 
 Si un miembro del Bureau es suspendido, el cargo que queda vacante puede ser cubierto por el resto del Bureau, con arreglo a las mismas normas que se aplican a los miembros dimisionarios del Bureau según el Reglamento de Procedimiento.
 
-# Consejo Asesor
+# Consejo Asesor {#ac}
 El Consejo Asesor (CA) está compuesto por un mínimo de dos y un máximo de cuatro miembros nombrados por la Asamblea General por un período de dos años, y no pueden ejercer más de dos mandatos consecutivos.
 
 Su función es asesorar y apoyar al Bureau, e informar a la Asamblea General sobre el funcionamiento de la Federación conjuntamente con el Bureau. El CA no tiene poder de decisión en lo que respecta a la gestión de la Federación.
@@ -274,12 +274,12 @@ Además, el CA también puede convocar una votación para suspender a un miembro
 
 Una suspensión aparta a un miembro del CA de su cargo hasta la siguiente Asamblea General inclusive. En caso de que la suspensión se mantenga, se celebrará una votación de censura contra el miembro suspendido, organizada conforme al Reglamento de Procedimiento, en la siguiente Asamblea General. Si la moción de censura no prospera, el miembro es repuesto en su cargo. Si la moción de censura se aprueba, la Asamblea General nombrará un sustituto conforme al Reglamento de Procedimiento.
 
-# Auditores
+# Auditores {#auditors}
 Habrá dos auditores, que serán elegidos en una Asamblea General por un período de dos años. Son responsables de examinar las cuentas y las finanzas generales de la Federación y de evaluar cómo ha ejecutado el Bureau las decisiones adoptadas por la Asamblea General. Elaborarán al menos anualmente un informe que se presentará a la Asamblea General.
 
 Es responsabilidad de los auditores poner su informe anual a disposición de las organizaciones miembros una vez al año, dos semanas antes de la celebración de la Asamblea General.
 
-# Defensor
+# Defensor {#ombudsperson}
 El Defensor supervisará cualquier caso de desacuerdo o conflicto, maltrato o abuso de poder y autoridad en cualquier parte de la Federación. La función del Defensor está sujeta a estrictas normas de confidencialidad y se ejercerá con plena integridad e imparcialidad, y con respeto a las garantías procesales, la dignidad y los valores liberales.
 
 El Defensor actuará como garante de la protección de los intereses de la Federación y de todas las personas vinculadas a ella en las actividades cotidianas del Bureau, la Oficina y los auditores (así como de los órganos no estatutarios, como los responsables de programa), y servirá como instancia independiente de negociación y mediación.
@@ -315,7 +315,7 @@ El Defensor está sujeto a estricta confidencialidad. El Defensor solo podrá di
 
 El Defensor no estará obligado a revelar la identidad de las personas denunciantes salvo cuando así lo exija el párrafo (c) o con el consentimiento explícito previsto en el párrafo (d). Cuando se requiera una divulgación obligatoria en virtud del párrafo (c), el Defensor informará, siempre que sea posible, a la persona afectada antes de la divulgación.
 
-# Comité de Disciplina y Arbitraje
+# Comité de Disciplina y Arbitraje {#cod}
 
 ## Composición
 
