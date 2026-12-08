@@ -321,7 +321,7 @@ Le Médiateur n'est pas tenu de divulguer l'identité des personnes à l'origine
 
 ## Composition
 
-Le Comité de discipline et d'arbitrage est composé de trois membres, approuvés par l'Assemblée générale pour un mandat de deux ans.
+Le Comité de discipline et d'arbitrage est composé de trois membres, approuvés par l'Assemblée générale pour un mandat de deux ans et ne peuvent exercer plus de deux mandats consécutifs.
 
 ## Vacances
 

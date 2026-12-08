@@ -329,7 +329,7 @@ The Ombudsperson shall not be required to disclose the identity of reporting per
 
 ## Composition 
 
-The Committee of Discipline and Arbitration shall be composed of three members, and approved by the General Assembly for a two year mandate.
+The Committee of Discipline and Arbitration shall be composed of three members, and approved by the General Assembly for a two year mandate and may serve no more than two consecutive terms.
 
 ## Vacancies 
 
