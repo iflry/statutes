@@ -114,7 +114,7 @@ Le Bureau de l'IFLRY est composé d'au moins trois et d'au plus sept membres él
 Le Bureau est responsable de la gestion journalière de la Fédération et du contrôle de toutes ses ressources. Le Bureau doit rendre compte à l'Assemblée générale. Les organisations membres régionales peuvent désigner des représentants régionaux au Bureau. Ces représentants ne disposent pas de droit de vote au sein du Bureau.
 
 ### Suspension, Démission et Révocation
-Les membres individuels du Bureau peuvent être suspendus de leurs fonctions. Un membre du Bureau peut démissionner à tout moment par notification écrite au Bureau. L'Assemblée générale, qu'elle soit ordinaire ou extraordinaire, peut révoquer un membre du Bureau au moyen d'une motion de défiance. Une motion de défiance requiert une majorité des deux tiers pour être adoptée, sauf si elle a été soumise en tant que proposition organisationnelle quatre semaines avant l'Assemblée générale, auquel cas une majorité simple suffit.
+Les membres individuels du Bureau peuvent être suspendus de leurs fonctions. Un membre du Bureau peut démissionner à tout moment par notification écrite au Bureau. L'Assemblée générale, qu'elle soit ordinaire ou extraordinaire, peut révoquer un membre du Bureau au moyen d'une motion de défiance. Une motion de défiance requiert une majorité simple des deux tiers pour être adoptée, sauf si elle a été soumise en tant que proposition organisationnelle quatre semaines avant l'Assemblée générale, auquel cas une majorité simple suffit.
 
 ### Statut juridique
 L'association est représentée à l'égard des tiers et en justice par au moins deux membres du Bureau de gestion agissant conjointement, sauf disposition contraire des Statuts ou du droit belge.

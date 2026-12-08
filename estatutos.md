@@ -114,7 +114,7 @@ El Bureau de IFLRY está compuesto por un mínimo de tres y un máximo de siete 
 El Bureau es responsable de la gestión diaria de la Federación y del control de todos sus recursos. El Bureau debe rendir cuentas ante la Asamblea General. Las organizaciones Miembros Regionales pueden nombrar Delegados Regionales ante el Bureau. Los Delegados Regionales ante el Bureau no tienen derecho de voto en el Bureau.
 
 ### Suspensión, dimisión y destitución
-Los miembros individuales del Bureau pueden ser suspendidos de su Bureau. Un miembro del Bureau puede dimitir en cualquier momento mediante notificación escrita al Bureau. La Asamblea General, ya sea ordinaria o extraordinaria, puede destituir a un miembro del Bureau mediante una moción de censura. Una moción de censura requiere una mayoría de dos tercios para ser aprobada, salvo que haya sido presentada como propuesta organizativa cuatro semanas antes de la Asamblea General, en cuyo caso basta una mayoría simple.
+Los miembros individuales del Bureau pueden ser suspendidos de su Bureau. Un miembro del Bureau puede dimitir en cualquier momento mediante notificación escrita al Bureau. La Asamblea General, ya sea ordinaria o extraordinaria, puede destituir a un miembro del Bureau mediante una moción de censura. Una moción de censura requiere una mayoría simple de dos tercios para ser aprobada, salvo que haya sido presentada como propuesta organizativa cuatro semanas antes de la Asamblea General, en cuyo caso basta una mayoría simple.
 
 ### Estatus jurídico
 La asociación estará representada frente a terceros y en asuntos jurídicos por al menos dos miembros del Bureau de Gestión actuando conjuntamente, salvo disposición en contrario de los Estatutos o del derecho belga.
