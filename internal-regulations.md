@@ -323,7 +323,9 @@ The Ombudsperson is bound by strict confidentiality. The Ombudsperson may disclo
 (a) To the Committee of Discipline and Arbitration or the ad hoc panel constituted under Article 5.6, as required by the Code of Conduct procedure;
 (b) To the Advisory Council, where necessary for the performance of the Ombudsperson's functions;
 (c) In cooperation with law enforcement, including mandatory reporting obligations under Belgian law or the law of the jurisdiction in which a relevant event takes place;
-(d) Where the affected person has given explicit written consent.
+(d) Where the affected person has given explicit written consent;
+(e) To the parties involved to the extent that makes sense to conduct the investigation;
+(f) To the Office and Bureau as required by the Code of Conduct procedure.
 
 The Ombudsperson shall not be required to disclose the identity of reporting persons except where required under paragraph (c) or with explicit consent under paragraph (d). Where mandatory disclosure under paragraph (c) is required, the Ombudsperson shall, where possible, inform the affected person before disclosure.
 
