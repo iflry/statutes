@@ -114,7 +114,7 @@ The IFLRY Bureau consists of at least three and no more than seven Bureau member
 The Bureau is responsible for the day-to-day management of the Federation and for the control of all its resources. The Bureau has to report to the General Assembly. Regional Member Organisations can appoint Regional Bureau Appointees. Regional Bureau Appointees do not have voting rights in the Bureau.
 
 ### Suspension, Resignation and Dismissal
-Individual Bureau Members can be suspended from their Bureau. A Bureau member may resign at any time by written notice to the Bureau. The General Assembly, whether ordinary or extraordinary, may dismiss a Bureau member by means of a motion of no-confidence. A motion of no-confidence requires a two-thirds majority to pass, unless it was submitted as an organisational proposal four weeks before the General Assembly, in which case a simple majority suffices.
+Individual Bureau Members can be suspended from their Bureau. A Bureau member may resign at any time by written notice to the Bureau. The General Assembly, whether ordinary or extraordinary, may dismiss a Bureau member by means of a motion of no-confidence. A motion of no-confidence requires a simple two-thirds majority to pass, unless it was submitted as an organisational proposal four weeks before the General Assembly, in which case a simple majority suffices.
 
 ### Legal Status
 The association shall be represented towards third parties and in legal matters by at least two members of the Managing Bureau acting jointly, unless otherwise specified by the Statutes or Belgian law.
