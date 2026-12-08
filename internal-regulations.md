@@ -309,6 +309,8 @@ The Ombudsperson shall produce an annual report presented at the General Assembl
 
 The Ombudsperson may also report directly to the General Assembly, the Advisory Council, or the Bureau where circumstances require, while maintaining confidentiality of individual cases.
 
+If the Ombudsperson dismisses a complaint and decides not to investigate it, the Bureau may overturn this decision. In such cases, the Ombudsperson shall take on the complaint as a case.
+
 ## Suspension
 (a) By the General Assembly: A motion of no-confidence against the Ombudsperson may be submitted by the Bureau, by the Advisory Council, or a Full Member organisation. The motion requires a two-thirds majority to pass, unless it was submitted as an Organisational Proposal four weeks before the General Assembly, in which case it can pass with a simple majority vote.
 (b) By the Advisory Council in cases of urgent misconduct: Where the Ombudsperson is suspected of serious misconduct, breach of confidentiality, or fraudulent behaviour, and where waiting for the next General Assembly would create unacceptable risk to the Federation or to individuals, the Advisory Council may suspend the Ombudsperson by a two-thirds majority vote. Such a vote must be called for by at least two AC members and announced to the AC, the Bureau, and member organisations at least two weeks before the AC vote, including the grounds for suspension. The Ombudsperson shall be informed of the grounds and given the opportunity to respond before the vote takes place.

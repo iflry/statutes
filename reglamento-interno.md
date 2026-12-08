@@ -301,6 +301,8 @@ El Defensor elaborará un informe anual que se presentará en la Asamblea Genera
 
 El Defensor también podrá informar directamente a la Asamblea General, al Consejo Asesor o al Bureau cuando las circunstancias lo requieran, manteniendo la confidencialidad de los casos individuales.
 
+Si el Defensor desestima una reclamación y decide no investigarla, el Bureau puede revocar esta decisión. En tales casos, el Defensor deberá asumir la reclamación como un caso.
+
 ## Suspensión
 (a) Por la Asamblea General: una moción de censura contra el Defensor puede ser presentada por el Bureau, por el Consejo Asesor o por una organización Miembro de Pleno Derecho. La moción requiere una mayoría de dos tercios para ser aprobada, salvo que haya sido presentada como propuesta organizativa cuatro semanas antes de la Asamblea General, en cuyo caso puede aprobarse por mayoría simple.
 (b) Por el Consejo Asesor en casos de falta urgente: cuando el Defensor sea sospechoso de falta grave, violación de la confidencialidad o conducta fraudulenta, y cuando esperar a la siguiente Asamblea General supondría un riesgo inaceptable para la Federación o para personas, el Consejo Asesor podrá suspender al Defensor mediante votación por mayoría de dos tercios. Dicha votación debe ser solicitada por al menos dos miembros del CA y anunciada al CA, al Bureau y a las organizaciones miembros al menos dos semanas antes de la votación del CA, incluyendo los motivos de la suspensión. El Defensor será informado de los motivos y tendrá la oportunidad de responder antes de que se celebre la votación.
