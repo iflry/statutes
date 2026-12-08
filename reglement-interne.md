@@ -179,7 +179,7 @@ Les membres nouvellement élus du Bureau doivent communiquer leurs domaines de r
 Les points (a) à (g) donnent un aperçu général de ce que peuvent recouvrir les responsabilités des Vice-présidents. L'objectif général est de confier à chaque Vice-président un portefeuille clair. Le portefeuille officiel de chaque Vice-président est arrêté lors de la première réunion du Bureau.
 
 ## Mandat {#bureau-term}
-Le Président, le Secrétaire général et le Trésorier sont élus pour une durée de deux ans, jusqu'à l'Assemblée générale correspondante. Les quatre Vice-présidents sont élus pour une durée d'un an, jusqu'à l'Assemblée générale correspondante. Ceci sans préjudice du droit de l'Assemblée générale de mettre en cause le Bureau et de contraindre des membres du Bureau à démissionner.
+Le Président, le Secrétaire général et le Trésorier sont élus pour une durée de deux ans, jusqu'à l'Assemblée générale correspondante. Jusqu'à quatre Vice-présidents sont élus pour une durée d'un an, jusqu'à l'Assemblée générale correspondante. Ceci sans préjudice du droit de l'Assemblée générale de mettre en cause le Bureau et de contraindre des membres du Bureau à démissionner.
 
 Les élections ont lieu lors de la première Assemblée générale de l'exercice social correspondant à la fin du mandat des membres du Bureau. La convocation aux élections est donnée en même temps que la convocation à l'Assemblée générale. En cas de démission d'un membre du Bureau, le Bureau a le pouvoir de désigner un remplaçant sans droit de vote jusqu'à la prochaine Assemblée générale, pour autant qu'aucune réunion de l'Assemblée générale n'ait lieu dans les 30 jours suivants.
 

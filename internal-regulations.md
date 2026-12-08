@@ -185,7 +185,7 @@ Newly elected Bureau members need to communicate their areas of responsibility t
 Points (a) to (g) give a general overview of what the Vice President responsibilities could entail. The general aim is to give each Vice President a clear portfolio. The official Vice President portfolio will be finalised during the first Bureau meeting.
 
 ## Term {#bureau-term}
-The President, the Secretary General and Treasurer are elected for the period of two years until the next General Assembly. The four Vice Presidents are elected for the period of one year until the next General Assembly. Notwithstanding the right of the General Assembly to put the Bureau on question and to force Bureau Members to resign. 
+The President, the Secretary General and Treasurer are elected for the period of two years until the next General Assembly. Up to four Vice Presidents are elected for the period of one year until the next General Assembly. Notwithstanding the right of the General Assembly to put the Bureau on question and to force Bureau Members to resign. 
 
 Elections shall be held at the first General Assembly of the financial year corresponding with the end of the Bureau members’ term. Notice of elections shall be given concurrently with notice of the General Assembly. In case of a resignation of a Bureau member, the Bureau has the power to appoint a replacement in a non-voting capacity until the next General Assembly, provided there is no meeting of the General Assembly in the following 30 days.
 
