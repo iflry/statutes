@@ -315,7 +315,9 @@ El Defensor está sujeto a estricta confidencialidad. El Defensor solo podrá di
 (a) al Comité de Disciplina y Arbitraje o al panel ad hoc constituido en virtud del artículo 5.6, según lo exija el procedimiento del Código de Conducta;
 (b) al Consejo Asesor, cuando sea necesario para el desempeño de las funciones del Defensor;
 (c) en cooperación con las autoridades policiales y judiciales, incluidas las obligaciones de denuncia obligatoria conforme al derecho belga o al derecho de la jurisdicción en la que tenga lugar un hecho relevante;
-(d) cuando la persona afectada haya dado su consentimiento explícito por escrito.
+(d) cuando la persona afectada haya dado su consentimiento explícito por escrito;
+(e) a las partes implicadas, en la medida en que sea pertinente para llevar a cabo la investigación;
+(f) a la Oficina y al Bureau, según lo exija el procedimiento del Código de Conducta.
 
 El Defensor no estará obligado a revelar la identidad de las personas denunciantes salvo cuando así lo exija el párrafo (c) o con el consentimiento explícito previsto en el párrafo (d). Cuando se requiera una divulgación obligatoria en virtud del párrafo (c), el Defensor informará, siempre que sea posible, a la persona afectada antes de la divulgación.
 

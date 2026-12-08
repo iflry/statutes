@@ -315,7 +315,9 @@ Le Médiateur est tenu à une stricte confidentialité. Le Médiateur ne peut di
 (a) au Comité de discipline et d'arbitrage ou au panel ad hoc constitué en vertu de l'article 5.6, comme l'exige la procédure du Code de conduite ;
 (b) au Conseil consultatif, lorsque cela est nécessaire à l'exercice des fonctions du Médiateur ;
 (c) dans le cadre d'une coopération avec les autorités répressives, y compris les obligations de signalement obligatoire prévues par le droit belge ou par le droit du territoire dans lequel un événement concerné a lieu ;
-(d) lorsque la personne concernée a donné son consentement écrit explicite.
+(d) lorsque la personne concernée a donné son consentement écrit explicite ;
+(e) aux parties concernées, dans la mesure où cela est utile à la conduite de l'enquête ;
+(f) au Secrétariat et au Bureau, comme l'exige la procédure du Code de conduite.
 
 Le Médiateur n'est pas tenu de divulguer l'identité des personnes à l'origine d'un signalement, sauf lorsque cela est requis au titre du paragraphe (c) ou avec le consentement explicite prévu au paragraphe (d). Lorsqu'une divulgation obligatoire au titre du paragraphe (c) est requise, le Médiateur informe, dans la mesure du possible, la personne concernée avant la divulgation.
 
