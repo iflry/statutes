@@ -1,6 +1,6 @@
 ---
 title: Code of Conduct of the International Federation of Liberal Youth
-date: As adopted by the Online Extraordinary General Assembly held on 2nd May 2026.
+date: As adopted by the 59th General Assembly held in Budapest, Hungary, 27th-29th November 2026.
 ---
 
 # Introduction
