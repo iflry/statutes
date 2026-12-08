@@ -80,7 +80,7 @@ Para optar a la membresía asociada, una organización debe:
 ### Miembro observador
 Para optar a la membresía observadora, una organización debe:
 
-(a) ser una organización juvenil nacional, o una organización juvenil subnacional que no forme parte de una organización nacional;
+(a) ser una organización juvenil o estudiantil, ya sea de ámbito nacional, subnacional o internacional, o no cumplir los criterios para ser miembro de pleno derecho, asociado o regional conforme al artículo 5.2 de los Estatutos;
 (b) no ser miembro de ninguna otra organización política paninternacional basada en ideas contrarias a las del Manifiesto;
 (c) estar organizada democráticamente;
 (d) haber asistido a al menos un evento de IFLRY antes de presentar la solicitud; a efectos de definir dicho evento, un seminario vinculado a una Asamblea General se considera el mismo evento; por tanto, la solicitud no puede presentarse en esa Asamblea General;
