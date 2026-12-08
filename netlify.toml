@@ -1,6 +1,0 @@
-[build]
-  # Command to run during the build process
-  command = "./install_dependencies.sh && make"
-  
-  # Directory to publish
-  publish = "build"
