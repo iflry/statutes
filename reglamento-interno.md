@@ -118,7 +118,7 @@ La solicitud de dimisión voluntaria de una organización miembro debe presentar
 
 Una moción de expulsión de un miembro puede ser presentada por el Bureau o por dos miembros de pleno derecho y debe presentarse cuatro semanas antes del inicio de la Asamblea General. Dicha moción puede presentarse si se sospecha que la organización miembro en cuestión ha incumplido alguna de las obligaciones de los miembros.
 
-Los miembros deben ser informados de esta moción tres semanas antes del inicio del evento estatutario. El Bureau está obligado a presentar una moción que confirme la expulsión de cualquier miembro que haya mantenido la condición de miembro candidato durante cuatro años.
+Los miembros deben ser informados de esta moción tres semanas antes del inicio del evento estatutario.
 
 La expulsión de la asociación se decidirá por mayoría de dos tercios de los presentes y votantes en la Asamblea General. Los miembros que ya no formen parte de la asociación no tienen derecho alguno sobre los activos financieros. Un miembro individual puede poner fin a su membresía mediante simple declaración escrita dirigida a la Oficina o al Presidente del Grupo de Miembros Individuales.
 
