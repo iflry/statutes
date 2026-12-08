@@ -160,7 +160,7 @@ Solo se debatirán formalmente las enmiendas presentadas 24 horas antes de la ap
 
 Las enmiendas secundarias podrán tramitarse en el acto si la Comisión Permanente correspondiente lo acepta por mayoría simple.
 
-# Comisiones Permanentes
+# Comisiones Permanentes {#ga-standing-committees}
 
 Las Comisiones Permanentes se reunirán en cada Asamblea General y emitirán una recomendación sobre las propuestas a la AG. Cada Comisión estará compuesta por un delegado de cada organización miembro de pleno derecho y asociada, seleccionado conforme a los procedimientos propios de cada organización. El Bureau estará representado en cada Comisión Permanente sin derecho a voto.
 
@@ -170,19 +170,19 @@ En cada Comisión Permanente, las organizaciones miembros tienen un voto cada un
 
 El Bureau nombrará, sujeto a confirmación por la Asamblea General, un presidente (los presidentes de sesión del congreso, salvo que se indique otra cosa) y un secretario para cada Comisión Permanente. En una Asamblea General Extraordinaria, una Comisión Permanente no se reunirá salvo que así se indique expresamente en el orden del día.
 
-## Comisión Permanente de Finanzas
+## Comisión Permanente de Finanzas {#ga-standing-committee-finances}
 La Comisión Permanente de Finanzas debatirá y examinará todos los documentos y enmiendas propuestos relativos a las finanzas de la Federación antes de su consideración por la AG.
 
 El Estatuto de Cuotas de Membresía para cada año siguiente será propuesto por el Bureau y distribuido entre las organizaciones miembros cuatro semanas antes de la Asamblea General. Incluirá el método de cálculo de las cuotas de membresía, las normas relativas a las solicitudes de cuota reducida y otras cuestiones relacionadas con las cuotas de membresía.
 
 El debate interno sobre las solicitudes financieras se desarrollará a puerta cerrada. Los participantes de la Asamblea General que representen a la organización miembro objeto del debate deberán abandonar la sala.
 
-## Comisión Permanente de Membresía
+## Comisión Permanente de Membresía {#ga-standing-committee-mem}
 La Comisión Permanente de Membresía tratará las cuestiones de membresía pertinentes antes de su consideración por la AG. Pueden ser solicitudes de membresía, suspensiones de membresía, expulsiones u otras cuestiones pertinentes.
 
 Toda cuestión relativa al tamaño declarado de una organización, su presupuesto o sus derechos de voto será examinada primero por esta comisión antes de ser considerada por la AG.
 
-## Comisión Permanente de Resoluciones y Manifiesto
+## Comisión Permanente de Resoluciones y Manifiesto {#ga-standing-committee-res}
 La Comisión Permanente de Resoluciones y Manifiesto tratará las modificaciones del Manifiesto, así como las resoluciones y las resoluciones de urgencia, antes de su consideración por la AG. Además, la Comisión mantendrá de forma continua un proceso de revisión y, en su caso, de modificación del Manifiesto.
 
 Los presidentes de sesión podrán fijar un plazo para las enmiendas secundarias a las propuestas políticas. Las resoluciones, las resoluciones de urgencia y las enmiendas a dichas propuestas políticas se aceptarán por mayoría simple. Las modificaciones del Manifiesto se adoptarán si son aceptadas por una mayoría de dos tercios de los presentes y votantes.
@@ -193,7 +193,7 @@ En la votación de las enmiendas, el presidente de sesión someterá normalmente
 
 El proponente de una resolución podrá retirarla en cualquier momento antes de que se celebre la votación.
 
-## Comisión Permanente de Documentos Estatutarios
+## Comisión Permanente de Documentos Estatutarios {#ga-standing-committee-rop}
 La Comisión Permanente de Documentos Estatutarios examinará toda propuesta de modificación de los Estatutos, el Reglamento de Procedimiento, el Reglamento Interno y el Código de Conducta antes de su consideración por la AG. Además, la Comisión de Normas propondrá, cuando sea necesario, normas adicionales aplicables a cada AG, que se adoptarán inmediatamente después de la constatación del quórum en cada AG.
 
 # Comisión Pre-Asamblea
@@ -216,7 +216,7 @@ No se requiere pase de lista ni quórum para la Comisión Pre-Asamblea.
 
 # Normas de funcionamiento de las sesiones {#standing-orders}
 
-## Pase de lista
+## Pase de lista {#ga-so-roll-call}
 Se realizará un pase de lista en la apertura de cada sesión de la AG y cuando se solicite. Se realizará en el orden alfabético inglés de los países en relación con la votación que se esté llevando a cabo.
 
 Durante el primer pase de lista de la AG, se llamará a todas las organizaciones miembros, independientemente de su intención previa de participar, de su situación actual y de si están presentes o no.
@@ -237,10 +237,10 @@ Al final del pase de lista deberá anunciarse lo siguiente:
 - si se han alcanzado los quórums requeridos;
 - el número de votos necesarios para cada tipo de mayoría según se define en el artículo 4: Umbrales de votación de los Estatutos.
 
-## Lista de oradores
+## Lista de oradores {#ga-so-speakers}
 El presidente de sesión podrá anunciar una lista de oradores y, con el consentimiento de la Asamblea General, declarar cerrada una lista. El presidente de sesión podrá anunciar un tiempo máximo para las intervenciones en el debate.
 
-## Cuestiones de procedimiento
+## Cuestiones de procedimiento {#ga-procedural-points}
 A continuación se presenta una lista limitada de las cuestiones de procedimiento que pueden plantearse durante la Asamblea General o sus Comisiones Permanentes. Estas cuestiones pueden interrumpir a un orador, no necesitan ser secundadas, no se someten a debate y no se someten a votación.
 
 Estas cuestiones incluirán, entre otras:
@@ -251,7 +251,7 @@ Estas cuestiones incluirán, entre otras:
 
 Si el presidente de sesión considera que una persona abusa de su derecho a plantear cuestiones de procedimiento, deberá pedirle que se abstenga de plantearlas hasta que las deliberaciones hayan avanzado.
 
-## Mociones de procedimiento
+## Mociones de procedimiento {#ga-so-procedural-motions}
 Las mociones de procedimiento deben ser secundadas salvo que se disponga otra cosa, no pueden interrumpir a los oradores salvo que se disponga otra cosa, no se someterán a debate salvo que se disponga otra cosa y requerirán mayoría simple para ser aprobadas salvo que se disponga otra cosa.
 
 El orden de las mociones de procedimiento incluirá, entre otras:
@@ -267,7 +267,7 @@ El orden de las mociones de procedimiento incluirá, entre otras:
 
 Si cualquiera de estas mociones aprobadas en una Comisión Permanente tuviera un efecto externo a la propia Comisión Permanente, se presentará a la Asamblea General como recomendación.
 
-# Actas
+# Actas {#ga-so-minutes}
 Las decisiones de la Asamblea General se harán constar en las actas y se pondrán a disposición de los miembros a más tardar 30 días después de la clausura de la Asamblea General. Todo nuevo documento estatutario adoptado por la Asamblea General se publicará junto con las actas. Las actas serán firmadas por los dos redactores de actas o, cuando solo se haya nombrado un redactor de actas, por dicho redactor. Un auditor que haya estado presente en la Asamblea General podrá cofirmar las actas tras revisar el borrador.
 
 En el caso de una Asamblea General Extraordinaria, no podrán adoptarse decisiones sobre puntos no incluidos en el orden del día.

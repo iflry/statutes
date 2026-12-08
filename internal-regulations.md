@@ -3,7 +3,7 @@ title: Internal Regulations of the International Federation of Liberal Youth
 date: As adopted by the 58th General Assembly held in Taipei, Taiwan, 11th-14th June 2026.
 ---
 
-# Membership
+# Membership {#mem}
 
 ## Rights
 All members have the right of information within the federation.
@@ -103,7 +103,7 @@ Bureau member or an appointee of the Bureau prior to their application being dis
 ### Individual Membership
 Everyone, aged between 18 and 35 years, who broadly agrees with the Manifesto and agrees with the aims of IFLRY, can become part of the Individual Members Group of IFLRY. An individual member cannot already be represented by an IFLRY Full or Associate Member Organisation.
 
-## Suspension 
+## Suspension {#mem-suspension}
 
 During suspension, an organisation or individual member will lose its rights but keep its obligation as stated in the statutes. Members of the Federation may be temporarily suspended if the targeted member organisation is suspected of breaching any of the membership obligations. A motion to suspend a member can be submitted by the Bureau or two full members and needs to be submitted four weeks prior to the start of the General Assembly.
 Members need to be informed about this motion three weeks prior to the start of the statutory event.
@@ -112,7 +112,7 @@ The suspension from the Federation is to be decided by a two-thirds majority. Ea
 
 An individual member who is not in good financial standing is automatically considered suspended until such time that they are in good standing again.
 
-## Termination
+## Termination {#mem-termination}
 
 The members can leave the Federation on the following conditions:
 
@@ -182,12 +182,12 @@ Vice Presidents are responsible but not limited to the following responsibilitie
 Newly elected Bureau members need to communicate their areas of responsibility to the IFLRY Member Organisations after the first Bureau meeting of their terms in office.
 Points (a) to (g) give a general overview of what the Vice President responsibilities could entail. The general aim is to give each Vice President a clear portfolio. The official Vice President portfolio will be finalised during the first Bureau meeting.
 
-## Term
+## Term {#bureau-term}
 The President, the Secretary General and Treasurer are elected for the period of two years until the next General Assembly. The four Vice Presidents are elected for the period of one year until the next General Assembly. Notwithstanding the right of the General Assembly to put the Bureau on question and to force Bureau Members to resign. 
 
 Elections shall be held at the first General Assembly of the financial year corresponding with the end of the Bureau members’ term. Notice of elections shall be given concurrently with notice of the General Assembly. In case of a resignation of a Bureau member, the Bureau has the power to appoint a replacement in a non-voting capacity until the next General Assembly, provided there is no meeting of the General Assembly in the following 30 days.
 
-## Obligations
+## Obligations {#bureau-obligations}
 
 ### Action Plan {#action-plan}
 
@@ -226,7 +226,7 @@ A suspension removes a Bureau member from his or her position up to and includin
 
 If a Bureau member is suspended, the subsequent vacant position can be filled by the remaining Bureau, under the same regulations as that for resigning Bureau members under the Rules of Procedure.
 
-# Advisory Council
+# Advisory Council {#ac}
 The Advisory Council (AC) consists of at least two and up to four members appointed by the General Assembly for a period of two years and are allowed to serve no more than two consecutive terms.
 
 Its function is to advise and support the Bureau, and to report to the General Assembly about the functioning of the Federation jointly with the Bureau. The AC has no decision-making powers when it comes to the running of the Federation.
@@ -281,12 +281,12 @@ Moreover, the AC can also call a vote to suspend an AC member if that member has
 
 A suspension removes an AC member from their position up to and including the next General Assembly. In a case where the suspension still stands, there will be a vote of no confidence against the suspended member organised as per the Rules of Procedure at the next General Assembly. If the motion of no-confidence fails the member is reinstated. If a motion of no-confidence is carried out, a replacement will be appointed by the General Assembly as per the Rules of Procedure.
 
-# Auditors
+# Auditors {#auditors}
 There shall be two auditors, who shall be elected at a General Assembly for a period of two years. They are responsible for examining the accounts and general finances of the Federation and assessing how the Bureau has carried out the decisions taken by the General Assembly. They shall produce a report at least annually which is presented to the General Assembly.
 
 It is the responsibility of the auditors to make their annual report available once a year to the member organisations two weeks before the General Assembly takes place.
 
-# Ombudsperson
+# Ombudsperson {#ombudsperson}
 The ombudsperson shall monitor any cases of disagreement or conflict, ill-treatment, or abuse of power and authority within any part of the Federation. The role of the Ombudsperson is bound by strict rules of confidentiality and shall be executed with full integrity, impartiality, and with respect to due process, dignity, and liberal values.
 
 The Ombudsperson shall serve as guardian to protect the interests of the Federation and all its associated individuals within the day-to-day proceedings of the Bureau, Office, and 
@@ -323,7 +323,7 @@ The Ombudsperson is bound by strict confidentiality. The Ombudsperson may disclo
 
 The Ombudsperson shall not be required to disclose the identity of reporting persons except where required under paragraph (c) or with explicit consent under paragraph (d). Where mandatory disclosure under paragraph (c) is required, the Ombudsperson shall, where possible, inform the affected person before disclosure.
 
-# Committee of Discipline and Arbitration
+# Committee of Discipline and Arbitration {#cod}
 
 ## Composition 
 
