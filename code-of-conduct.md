@@ -119,3 +119,42 @@ Both retaliation complaints and allegations of abusive, false, or malicious repo
 
 ## Governing Procedure {.unnumbered}
 All complaints made or incidents reported under this policy will be handled as per procedure/s outlined in IFLRY’s Code of Conduct, Statutes, Rules of Procedure, and Internal Regulations.
+
+# Annex 2: Anti-Corruption Policy {.unnumbered}
+
+## Introduction {.unnumbered}
+In accordance with our core values of transparency, accountability, and integrity, the International Federation of Liberal Youth (IFLRY), maintains a zero-tolerance policy toward corruption, bribery, fraud, and any form of ethical or financial malpractice. We are committed to conducting all our activities and handling our grants, donor funds, or any earnings in the most honest manner.
+
+## Meaning of Corruption {.unnumbered}
+IFLRY recognizes corruption as abuse of trust, power or position for improper gain. This includes (but is not limited to):
+
+**Extortion:** Obtaining money, property, or services through coercion, threats, or abuse of power.
+
+**Embezzlement:** The misappropriation or misuse of IFLRY funds and property for personal gain or purposes other than the approved project activities.
+
+**Conflicts of Interest:** A situation where an individual’s personal, political, or financial interests (or those of their home MO) interfere, or appear to interfere, with their ability to act in the best interest of IFLRY.
+
+**Nepotism & Favoritism:** The unfair distribution of IFLRY opportunities and resources to friends, family, or close political allies, bypassing the merit-based and transparent selection criteria.
+
+**Bribery:** Offering or giving money, valuables, political favours, to influence an action or expedite a process. (Eg. obtaining a quick visa through unofficial channels, meddling with the outcome of Bureau elections etc.)
+
+**Fraud:** Using deceit or false pretenses for unlawful gain, specifically including the submission of falsified receipts, travel claims, or financial reports to the IFLRY Office or its donors and partners.
+
+**Sextortion:** The abuse of power or seniority within the federation to solicit sexual favors, often in exchange for political advancement, mentorship, or inclusion in high-profile IFLRY delegations. This is a severe breach of both this Policy and IFLRY’s Code of Conduct.
+
+## Combatting Corruption {.unnumbered}
+To maintain the highest level of financial and ethical integrity, the following controls are mandatory:
+
+- IFLRY shall maintain accurate and complete financial records that are subject to internal and external audit requirements.
+- Every transaction must be supported by a valid, third-party invoice or receipt.
+- No single individual shall have the sole authority to both approve and execute a payment, if it exceeds their defined transaction limits and powers.
+- Only low-value items (souvenirs/promotional materials) given in the spirit of international cooperation may be accepted. Cash or expensive gifts intended to influence IFLRY’s political decisions or project selection are strictly prohibited.
+- Individuals must disclose potential conflicts and recuse themselves from discussions and votes regarding decisions that may lead to conflict of interest (e.g., grants, hiring etc.).
+- Participant selection for events and project activities must be transparently based on merit and the criteria set out in the call for applications, free from personal favors or external pressure.
+- All project expenditures must strictly adhere to the guidelines provided by donor institutions.
+
+## Reporting and Whistleblowing {.unnumbered}
+Individuals who suspect a violation of this Policy are encouraged to report their concerns immediately. Any breach herein also constitutes a serious violation of IFLRY’s Code of Conduct. IFLRY guarantees that no individual will suffer adverse consequences for reporting suspected corruption in good faith. Concerns shall be reported and addressed in accordance with the procedures set out in the IFLRY’s Whistleblower Policy and Section 10 of the Code of Conduct.
+
+## Consequences {.unnumbered}
+Depending on the findings of the investigation, consequences for a corrupt practice may include termination of employment, expulsion from the Federation, exclusion from IFLRY's activities, or the end of a partnership or business relationship, as applicable. IFLRY reserves the right to refer matters involving financial crime or embezzlement to the relevant legal authorities in the applicable jurisdiction.
