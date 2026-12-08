@@ -125,10 +125,10 @@ L'association est représentée à l'égard des tiers et en justice par au moins
 L'exercice social de l'IFLRY correspond à l'année civile.
 
 # Modification des documents
-Toute proposition visant à modifier les documents visés à l'[article](#docs) peut être adoptée à la majorité des deux tiers de l'Assemblée générale. Les propositions de modification des Statuts doivent être introduites par le Bureau ou par un groupe d'au moins deux organisations membres effectives. Les modifications doivent être soumises dans la langue utilisée pour ce document, telle que décrite à l'[article](#language).
+Toute proposition visant à modifier les documents visés à l'[article](#docs) peut être adoptée à la majorité absolue des deux tiers de l'Assemblée générale. Les propositions de modification des Statuts doivent être introduites par le Bureau ou par un groupe d'au moins deux organisations membres effectives. Les modifications doivent être soumises dans la langue utilisée pour ce document, telle que décrite à l'[article](#language).
 
 # Dissolution
-Toute proposition visant à dissoudre la Fédération doit être introduite par le Bureau, par un groupe d'organisations membres effectives représentant au moins un cinquième des voix qui auraient pu être exprimées lors de la dernière Assemblée générale, ou par un groupe d'au moins un quart des organisations membres effectives. Toute proposition de dissolution de la Fédération doit être adoptée par deux Assemblées générales consécutives. Lors de la première Assemblée générale, la proposition doit être soutenue par au moins une majorité des deux tiers. Lors de la seconde Assemblée générale, la même proposition doit être adoptée à la majorité simple pour entrer en vigueur.
+Toute proposition visant à dissoudre la Fédération doit être introduite par le Bureau, par un groupe d'organisations membres effectives représentant au moins un cinquième des voix qui auraient pu être exprimées lors de la dernière Assemblée générale, ou par un groupe d'au moins un quart des organisations membres effectives. Toute proposition de dissolution de la Fédération doit être adoptée par deux Assemblées générales consécutives. Lors de la première Assemblée générale, la proposition doit être soutenue par au moins une majorité absolue des deux tiers. Lors de la seconde Assemblée générale, la même proposition doit être adoptée à la majorité simple pour entrer en vigueur.
 
 L'Assemblée générale détermine les modalités de dissolution de la Fédération et les modalités de liquidation.
 
