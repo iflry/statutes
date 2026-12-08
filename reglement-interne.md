@@ -103,7 +103,7 @@ Toute personne âgée de 18 à 35 ans qui adhère globalement au Manifeste et so
 Pendant la suspension, une organisation ou un membre individuel perd ses droits mais conserve ses obligations telles que prévues par les Statuts. Les membres de la Fédération peuvent être temporairement suspendus si l'organisation membre visée est soupçonnée d'avoir manqué à l'une des obligations des membres. Une motion de suspension d'un membre peut être introduite par le Bureau ou par deux membres effectifs et doit être soumise quatre semaines avant le début de l'Assemblée générale.
 Les membres doivent être informés de cette motion trois semaines avant le début de l'événement statutaire.
 
-La suspension de la Fédération est décidée à la majorité des deux tiers. Chaque suspension est valable pour une durée maximale d'un an et peut être levée à tout moment par l'organe statutaire compétent.
+La suspension est décidée selon le même seuil de vote que celui qui serait appliqué pour admettre un membre du même type en vertu de l'article 5.2-3 des Statuts. Chaque suspension est valable pour une durée maximale d'un an et peut être levée à tout moment par l'organe statutaire compétent.
 
 Un membre individuel qui n'est pas en règle financièrement est automatiquement considéré comme suspendu jusqu'à ce qu'il soit de nouveau en règle.
 
@@ -120,7 +120,7 @@ Une motion d'exclusion d'un membre peut être introduite par le Bureau ou par de
 
 Les membres doivent être informés de cette motion trois semaines avant le début de l'événement statutaire.
 
-L'exclusion de l'association est décidée à la majorité des deux tiers des membres présents et votants à l'Assemblée générale. Les membres qui ne font plus partie de l'association n'ont aucun droit sur les actifs financiers. Un membre individuel peut mettre fin à son adhésion par simple déclaration écrite adressée au Secrétariat ou au Président du Groupe des membres individuels.
+L'exclusion est décidée selon le même seuil de vote que celui qui serait appliqué pour admettre un membre du même type en vertu de l'article 5.2-3 des Statuts. Les membres qui ne font plus partie de l'association n'ont aucun droit sur les actifs financiers. Un membre individuel peut mettre fin à son adhésion par simple déclaration écrite adressée au Secrétariat ou au Président du Groupe des membres individuels.
 
 # Bureau {#bureau}
 

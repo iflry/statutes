@@ -108,7 +108,7 @@ Everyone, aged between 18 and 35 years, who broadly agrees with the Manifesto an
 During suspension, an organisation or individual member will lose its rights but keep its obligation as stated in the statutes. Members of the Federation may be temporarily suspended if the targeted member organisation is suspected of breaching any of the membership obligations. A motion to suspend a member can be submitted by the Bureau or two full members and needs to be submitted four weeks prior to the start of the General Assembly.
 Members need to be informed about this motion three weeks prior to the start of the statutory event.
 
-The suspension from the Federation is to be decided by a two-thirds majority. Each suspension is valid for a maximum of one year and may be revoked at any time by the relevant statutory body.
+Suspension shall be decided by the same voting threshold as would be used to admit a member of the same type under Article 5.2-3 of the Statutes. Each suspension is valid for a maximum of one year and may be revoked at any time by the relevant statutory body.
 
 An individual member who is not in good financial standing is automatically considered suspended until such time that they are in good standing again.
 
@@ -125,7 +125,7 @@ A motion to expel a member can be submitted by the Bureau or two full members an
 
 Members need to be informed about this motion three weeks prior to the start of the statutory event.
 
-The expulsion from the association is to be decided by a two-thirds majority of those present and voting at the General Assembly. Members that are no longer part of the association have no rights to the financial assets. An individual member can terminate their membership by simple written declaration to the Office or Individual Members Group Chair.
+Expulsion shall be decided by the same voting threshold as would be used to admit a member of the same type under Article 5.2-3 of the Statutes. Members that are no longer part of the association have no rights to the financial assets. An individual member can terminate their membership by simple written declaration to the Office or Individual Members Group Chair.
 
 # Bureau {#bureau}
 
