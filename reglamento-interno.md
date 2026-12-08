@@ -325,7 +325,7 @@ El Comité de Disciplina y Arbitraje estará compuesto por tres miembros, aproba
 
 ## Vacantes
 
-Las vacantes se cubrirán por cooptación por el Consejo Asesor en conjunto con el Defensor; la persona podrá entonces ser confirmada como miembro de pleno derecho del comité mediante votación en la siguiente Asamblea General. La persona también puede optar por no solicitar la pertenencia al comité, y otros candidatos pueden presentarse. Tras la elección, el candidato elegido ejercerá el resto del mandato del comité.
+Las vacantes se cubrirán con miembros interinos del Comité, por cooptación por el Consejo Asesor en conjunto con el Defensor; la persona podrá entonces ser confirmada como miembro de pleno derecho del comité mediante votación en la siguiente Asamblea General. La persona también puede optar por no solicitar la pertenencia al comité, y otros candidatos pueden presentarse. Tras la elección, el candidato elegido ejercerá el resto del mandato del comité.
 
 ## Jurisdicción
 
