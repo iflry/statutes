@@ -103,7 +103,7 @@ Toda persona de entre 18 y 35 años que comparta en términos generales el Manif
 Durante la suspensión, una organización o un miembro individual perderá sus derechos pero conservará sus obligaciones según lo establecido en los Estatutos. Los miembros de la Federación pueden ser suspendidos temporalmente si se sospecha que la organización miembro en cuestión ha incumplido alguna de las obligaciones de los miembros. Una moción de suspensión de un miembro puede ser presentada por el Bureau o por dos miembros de pleno derecho y debe presentarse cuatro semanas antes del inicio de la Asamblea General.
 Los miembros deben ser informados de esta moción tres semanas antes del inicio del evento estatutario.
 
-La suspensión de la Federación se decidirá por mayoría de dos tercios. Cada suspensión tiene una validez máxima de un año y puede ser revocada en cualquier momento por el órgano estatutario competente.
+La suspensión se decidirá según el mismo umbral de votación que se aplicaría para admitir a un miembro del mismo tipo conforme al artículo 5.2-3 de los Estatutos. Cada suspensión tiene una validez máxima de un año y puede ser revocada en cualquier momento por el órgano estatutario competente.
 
 Un miembro individual que no esté al corriente de sus obligaciones financieras se considera automáticamente suspendido hasta que vuelva a estar al corriente.
 
@@ -120,7 +120,7 @@ Una moción de expulsión de un miembro puede ser presentada por el Bureau o por
 
 Los miembros deben ser informados de esta moción tres semanas antes del inicio del evento estatutario.
 
-La expulsión de la asociación se decidirá por mayoría de dos tercios de los presentes y votantes en la Asamblea General. Los miembros que ya no formen parte de la asociación no tienen derecho alguno sobre los activos financieros. Un miembro individual puede poner fin a su membresía mediante simple declaración escrita dirigida a la Oficina o al Presidente del Grupo de Miembros Individuales.
+La expulsión se decidirá según el mismo umbral de votación que se aplicaría para admitir a un miembro del mismo tipo conforme al artículo 5.2-3 de los Estatutos. Los miembros que ya no formen parte de la asociación no tienen derecho alguno sobre los activos financieros. Un miembro individual puede poner fin a su membresía mediante simple declaración escrita dirigida a la Oficina o al Presidente del Grupo de Miembros Individuales.
 
 # Bureau {#bureau}
 
