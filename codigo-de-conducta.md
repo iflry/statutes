@@ -119,3 +119,42 @@ Tanto las denuncias por represalias como las alegaciones de denuncias abusivas, 
 
 ## Procedimiento aplicable {.unnumbered}
 Todas las quejas presentadas o incidentes denunciados en virtud de la presente política se tramitarán conforme a los procedimientos establecidos en el Código de Conducta, los Estatutos, el Reglamento de Procedimiento y el Reglamento Interno de la IFLRY.
+
+# Anexo 2: Política de lucha contra la corrupción {.unnumbered}
+
+## Introducción {.unnumbered}
+De conformidad con sus valores fundamentales de transparencia, rendición de cuentas e integridad, la International Federation of Liberal Youth (IFLRY) mantiene una política de tolerancia cero frente a la corrupción, el soborno, el fraude y cualquier forma de mala práctica ética o financiera. Nos comprometemos a llevar a cabo todas nuestras actividades y a gestionar nuestras subvenciones, los fondos de donantes y cualquier otro ingreso de la manera más honesta.
+
+## Definición de corrupción {.unnumbered}
+La IFLRY entiende por corrupción el abuso de confianza, poder o posición para obtener un beneficio indebido. Esto incluye (sin carácter limitativo):
+
+**Extorsión:** obtener dinero, bienes o servicios mediante coacción, amenazas o abuso de poder.
+
+**Malversación:** la apropiación indebida o el uso indebido de fondos y bienes de la IFLRY para beneficio personal o para fines distintos de las actividades de proyecto aprobadas.
+
+**Conflictos de intereses:** una situación en la que los intereses personales, políticos o financieros de una persona (o los de su organización miembro de origen) interfieren, o parecen interferir, en su capacidad para actuar en el mejor interés de la IFLRY.
+
+**Nepotismo y favoritismo:** el reparto injusto de oportunidades y recursos de la IFLRY entre amigos, familiares o aliados políticos cercanos, eludiendo los criterios de selección transparentes y basados en el mérito.
+
+**Soborno:** ofrecer o entregar dinero, objetos de valor o favores políticos para influir en una actuación o agilizar un trámite (por ejemplo, obtener rápidamente un visado por vías no oficiales o interferir en el resultado de las elecciones al Bureau).
+
+**Fraude:** recurrir al engaño o a falsas apariencias para obtener un beneficio ilícito, en particular mediante la presentación de recibos, solicitudes de gastos de viaje o informes financieros falsificados a la Oficina de la IFLRY o a sus donantes y socios.
+
+**Sextorsión:** el abuso de poder o de antigüedad dentro de la federación para solicitar favores sexuales, a menudo a cambio de promoción política, mentoría o la inclusión en delegaciones destacadas de la IFLRY. Constituye una infracción grave tanto de la presente Política como del Código de Conducta de la IFLRY.
+
+## Lucha contra la corrupción {.unnumbered}
+Para mantener el más alto nivel de integridad financiera y ética, los siguientes controles son obligatorios:
+
+- La IFLRY mantendrá registros financieros exactos y completos, sujetos a los requisitos de auditoría interna y externa.
+- Toda transacción debe estar respaldada por una factura o un recibo válido emitido por un tercero.
+- Ninguna persona tendrá por sí sola la facultad de aprobar y ejecutar un pago cuando este supere los límites de transacción y las facultades que se le hayan atribuido.
+- Solo podrán aceptarse artículos de escaso valor (recuerdos o material promocional) entregados con espíritu de cooperación internacional. Quedan estrictamente prohibidos el dinero en efectivo o los regalos costosos destinados a influir en las decisiones políticas de la IFLRY o en la selección de proyectos.
+- Toda persona debe declarar los posibles conflictos y abstenerse de participar en los debates y votaciones sobre decisiones que puedan dar lugar a un conflicto de intereses (por ejemplo, subvenciones o contrataciones).
+- La selección de participantes en eventos y actividades de proyecto debe basarse de forma transparente en el mérito y en los criterios establecidos en la convocatoria, sin favores personales ni presiones externas.
+- Todos los gastos de proyecto deben ajustarse estrictamente a las directrices de las instituciones donantes.
+
+## Denuncia y protección de denunciantes {.unnumbered}
+Se anima a toda persona que sospeche una infracción de la presente Política a comunicar sus preocupaciones de inmediato. Cualquier infracción de la presente Política constituye asimismo una infracción grave del Código de Conducta de la IFLRY. La IFLRY garantiza que ninguna persona sufrirá consecuencias adversas por denunciar de buena fe una presunta corrupción. Las preocupaciones se comunicarán y tratarán conforme a los procedimientos establecidos en la Política de protección de denunciantes de la IFLRY y en la sección 10 del Código de Conducta.
+
+## Consecuencias {.unnumbered}
+En función de las conclusiones de la investigación, las consecuencias de una práctica corrupta pueden incluir, según proceda, la terminación de la relación laboral, la expulsión de la Federación, la exclusión de las actividades de la IFLRY o la finalización de una colaboración o relación comercial. La IFLRY se reserva el derecho de remitir los asuntos que impliquen delitos financieros o malversación a las autoridades judiciales competentes de la jurisdicción correspondiente.

@@ -119,3 +119,42 @@ Les plaintes pour représailles comme les allégations de signalement abusif, fa
 
 ## Procédure applicable {.unnumbered}
 Toutes les plaintes déposées ou tous les incidents signalés au titre de la présente politique sont traités conformément aux procédures prévues par le Code de conduite, les Statuts, le Règlement d'ordre intérieur et le Règlement interne de l'IFLRY.
+
+# Annexe 2 : Politique de lutte contre la corruption {.unnumbered}
+
+## Introduction {.unnumbered}
+Conformément à ses valeurs fondamentales de transparence, de responsabilité et d'intégrité, l'International Federation of Liberal Youth (IFLRY) applique une politique de tolérance zéro à l'égard de la corruption, des pots-de-vin, de la fraude et de toute forme de faute éthique ou financière. Nous nous engageons à mener toutes nos activités et à gérer nos subventions, les fonds des donateurs et toute autre recette de la manière la plus honnête qui soit.
+
+## Définition de la corruption {.unnumbered}
+L'IFLRY entend par corruption l'abus de confiance, de pouvoir ou de position en vue d'un avantage indu. Cela comprend (sans s'y limiter) :
+
+**Extorsion :** obtenir de l'argent, des biens ou des services par la contrainte, la menace ou l'abus de pouvoir.
+
+**Détournement de fonds :** l'appropriation illicite ou l'utilisation abusive de fonds et de biens de l'IFLRY à des fins personnelles ou à des fins autres que les activités de projet approuvées.
+
+**Conflits d'intérêts :** une situation dans laquelle les intérêts personnels, politiques ou financiers d'une personne (ou ceux de son organisation membre d'origine) interfèrent, ou semblent interférer, avec sa capacité à agir dans l'intérêt supérieur de l'IFLRY.
+
+**Népotisme et favoritisme :** la répartition inéquitable des opportunités et des ressources de l'IFLRY au profit d'amis, de membres de la famille ou de proches alliés politiques, en contournant les critères de sélection transparents fondés sur le mérite.
+
+**Corruption active :** offrir ou donner de l'argent, des objets de valeur ou des faveurs politiques afin d'influencer une action ou d'accélérer une procédure (par exemple, obtenir rapidement un visa par des voies non officielles, ou s'immiscer dans le résultat des élections du Bureau).
+
+**Fraude :** recourir à la tromperie ou à de fausses déclarations en vue d'un gain illicite, notamment par la présentation de reçus, de demandes de remboursement de frais de voyage ou de rapports financiers falsifiés au Secrétariat de l'IFLRY ou à ses donateurs et partenaires.
+
+**Sextorsion :** l'abus de pouvoir ou d'ancienneté au sein de la fédération pour solliciter des faveurs sexuelles, souvent en échange d'un avancement politique, d'un mentorat ou d'une place dans des délégations de l'IFLRY de premier plan. Il s'agit d'une violation grave tant de la présente Politique que du Code de conduite de l'IFLRY.
+
+## Lutte contre la corruption {.unnumbered}
+Afin de garantir le plus haut niveau d'intégrité financière et éthique, les contrôles suivants sont obligatoires :
+
+- L'IFLRY tient des registres financiers exacts et complets, soumis aux exigences d'audit interne et externe.
+- Chaque transaction doit être justifiée par une facture ou un reçu valable émis par un tiers.
+- Aucune personne ne peut à elle seule à la fois approuver et exécuter un paiement lorsque celui-ci dépasse les limites de transaction et les pouvoirs qui lui ont été attribués.
+- Seuls des articles de faible valeur (souvenirs, matériel promotionnel) offerts dans un esprit de coopération internationale peuvent être acceptés. Les cadeaux en espèces ou de valeur destinés à influencer les décisions politiques de l'IFLRY ou la sélection de projets sont strictement interdits.
+- Toute personne doit déclarer les conflits d'intérêts potentiels et se récuser des discussions et des votes portant sur des décisions susceptibles de donner lieu à un conflit d'intérêts (par exemple, subventions, recrutements).
+- La sélection des participants aux événements et aux activités de projet doit reposer de manière transparente sur le mérite et sur les critères définis dans l'appel à candidatures, sans faveurs personnelles ni pressions extérieures.
+- Toutes les dépenses de projet doivent respecter strictement les lignes directrices fournies par les institutions donatrices.
+
+## Signalement et lancement d'alerte {.unnumbered}
+Toute personne qui soupçonne une violation de la présente Politique est encouragée à signaler ses préoccupations immédiatement. Toute violation de la présente Politique constitue également une violation grave du Code de conduite de l'IFLRY. L'IFLRY garantit qu'aucune personne ne subira de conséquences défavorables pour avoir signalé de bonne foi une corruption présumée. Les préoccupations sont signalées et traitées conformément aux procédures prévues par la Politique relative aux lanceurs d'alerte de l'IFLRY et par la section 10 du Code de conduite.
+
+## Conséquences {.unnumbered}
+Selon les conclusions de l'enquête, les conséquences d'une pratique de corruption peuvent comprendre, selon le cas, la fin du contrat de travail, l'exclusion de la Fédération, l'exclusion des activités de l'IFLRY ou la fin d'un partenariat ou d'une relation d'affaires. L'IFLRY se réserve le droit de saisir les autorités judiciaires compétentes de la juridiction concernée pour toute affaire impliquant une infraction financière ou un détournement de fonds.
