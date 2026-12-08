@@ -301,6 +301,8 @@ Le Médiateur produit un rapport annuel présenté à l'Assemblée générale. L
 
 Le Médiateur peut également faire rapport directement à l'Assemblée générale, au Conseil consultatif ou au Bureau lorsque les circonstances l'exigent, tout en préservant la confidentialité des cas individuels.
 
+Si le Médiateur rejette une plainte et décide de ne pas l'instruire, le Bureau peut annuler cette décision. Dans ce cas, le Médiateur doit prendre en charge la plainte en tant que dossier.
+
 ## Suspension
 (a) Par l'Assemblée générale : une motion de défiance à l'égard du Médiateur peut être introduite par le Bureau, par le Conseil consultatif ou par une organisation membre effective. La motion requiert une majorité des deux tiers pour être adoptée, sauf si elle a été soumise en tant que proposition organisationnelle quatre semaines avant l'Assemblée générale, auquel cas elle peut être adoptée à la majorité simple.
 (b) Par le Conseil consultatif en cas de faute urgente : lorsque le Médiateur est soupçonné d'une faute grave, d'une violation de la confidentialité ou d'un comportement frauduleux, et que l'attente de la prochaine Assemblée générale créerait un risque inacceptable pour la Fédération ou pour des personnes, le Conseil consultatif peut suspendre le Médiateur par un vote à la majorité des deux tiers. Un tel vote doit être demandé par au moins deux membres du CC et annoncé au CC, au Bureau et aux organisations membres au moins deux semaines avant le vote du CC, en précisant les motifs de la suspension. Le Médiateur est informé des motifs et a la possibilité d'y répondre avant la tenue du vote.
