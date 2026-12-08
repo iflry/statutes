@@ -1,6 +1,6 @@
 ---
 title: Estatutos de la International Federation of Liberal Youth
-date: Tal como fueron adoptados por la 58ª Asamblea General celebrada en Taipéi, Taiwán, del 11 al 14 de junio de 2026.
+date: Tal como fueron adoptados por la 59ª Asamblea General celebrada en Budapest, Hungría, del 27 al 29 de noviembre de 2026.
 ---
 
 # Generalidades
