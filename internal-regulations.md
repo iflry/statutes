@@ -353,6 +353,10 @@ The chairperson of the committee shall be elected by its members. The committee 
 
 This suspension must be passed by a two-thirds majority on both bodies. A suspension removes a committee member from their position up to and including the next General Assembly.
 
+If they believe that a CDA member fails to fulfil their duties without providing a reason in advance, the Bureau, a fellow CDA member, or the Ombudsperson may refer the matter to the Advisory Council. The Advisory Council shall then decide whether the CDA member remains able to adequately fulfil their responsibilities. They may then decide to suspend the CDA member by a two-thirds majority. What constitutes a failure to fulfil duties shall be defined in the CDA’s own rules of procedure, presented to the General Assembly under this Article.
+
+When the Advisory Council has suspended a member of the CDA, a motion of no confidence in the suspended member shall be submitted for the consideration of next General Assembly, in accordance with the Rules of Procedure. If the motion of no confidence is rejected, the suspension shall lapse and the member shall be reinstated for the remainder of their mandate. If the motion is adopted, the member's mandate shall terminate, and the resulting vacancy shall be filled in accordance with Article 6.2 of these Internal Regulations.
+
 ## Additional Rights
 
 The committee shall possess the right to propose changes to the statutes and Code of Conduct in order to enhance the disciplinary, arbitration and safeguarding procedures of IFLRY.

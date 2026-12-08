@@ -345,6 +345,10 @@ Le président du Comité est élu par ses membres. Le Comité arrête son propre
 
 Cette suspension doit être adoptée à la majorité des deux tiers au sein des deux organes. Une suspension écarte un membre du Comité de ses fonctions jusqu'à et y compris la prochaine Assemblée générale.
 
+S'il est estimé qu'un membre du Comité manque à ses obligations sans en avoir donné la raison au préalable, le Bureau, un autre membre du Comité ou le Médiateur peut saisir le Conseil consultatif. Le Conseil consultatif décide alors si le membre du Comité reste en mesure de s'acquitter convenablement de ses responsabilités. Il peut ensuite décider de suspendre le membre du Comité à la majorité des deux tiers. Ce qui constitue un manquement aux obligations est défini dans le règlement intérieur propre du Comité, présenté à l'Assemblée générale conformément au présent article.
+
+Lorsque le Conseil consultatif a suspendu un membre du Comité, une motion de défiance à l'égard du membre suspendu est soumise à l'examen de la prochaine Assemblée générale, conformément au Règlement d'ordre intérieur. Si la motion de défiance est rejetée, la suspension prend fin et le membre est réintégré pour la durée restante de son mandat. Si la motion est adoptée, le mandat du membre prend fin et la vacance qui en résulte est pourvue conformément à l'article 6.2 du présent Règlement interne.
+
 ## Droits supplémentaires
 
 Le Comité dispose du droit de proposer des modifications des Statuts et du Code de conduite afin de renforcer les procédures disciplinaires, d'arbitrage et de protection de l'IFLRY.

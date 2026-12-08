@@ -345,6 +345,10 @@ El presidente del comité será elegido por sus miembros. El comité decidirá s
 
 Esta suspensión debe aprobarse por mayoría de dos tercios en ambos órganos. Una suspensión aparta a un miembro del comité de su cargo hasta la siguiente Asamblea General inclusive.
 
+Si se considera que un miembro del Comité incumple sus obligaciones sin haber dado una razón con antelación, el Bureau, otro miembro del Comité o el Defensor podrán remitir el asunto al Consejo Asesor. El Consejo Asesor decidirá entonces si el miembro del Comité sigue siendo capaz de cumplir adecuadamente sus responsabilidades. Podrá entonces decidir suspender al miembro del Comité por mayoría de dos tercios. Lo que constituye un incumplimiento de las obligaciones se definirá en el reglamento interno propio del Comité, presentado a la Asamblea General conforme al presente artículo.
+
+Cuando el Consejo Asesor haya suspendido a un miembro del Comité, se someterá a la consideración de la próxima Asamblea General una moción de censura contra el miembro suspendido, de conformidad con el Reglamento de Procedimiento. Si la moción de censura es rechazada, la suspensión quedará sin efecto y el miembro será restituido por el resto de su mandato. Si la moción es aprobada, el mandato del miembro terminará y la vacante resultante se cubrirá de conformidad con el artículo 6.2 del presente Reglamento Interno.
+
 ## Derechos adicionales
 
 El comité tendrá derecho a proponer cambios en los Estatutos y en el Código de Conducta con el fin de mejorar los procedimientos disciplinarios, de arbitraje y de protección de IFLRY.
