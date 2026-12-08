@@ -333,7 +333,7 @@ The Committee of Discipline and Arbitration shall be composed of three members, 
 
 ## Vacancies 
 
-Vacancies shall be filled through co-option by the Advisory Council in conjunction with the Ombudsperson, the individual can then be confirmed as a full member of the committee through a vote at the next General Assembly. The individual may also choose not to seek membership of the committee, and other candidates may run. After the election, the successful candidate shall serve the remainder of the committee’s mandate.
+Vacancies shall be filled as interim CDA members through co-option by the Advisory Council in conjunction with the Ombudsperson, the individual can then be confirmed as a full member of the committee through a vote at the next General Assembly. The individual may also choose not to seek membership of the committee, and other candidates may run. After the election, the successful candidate shall serve the remainder of the committee’s mandate.
 
 ## Jurisdiction 
 

@@ -325,7 +325,7 @@ Le Comité de discipline et d'arbitrage est composé de trois membres, approuvé
 
 ## Vacances
 
-Les vacances sont pourvues par cooptation par le Conseil consultatif en concertation avec le Médiateur ; la personne peut ensuite être confirmée comme membre à part entière du Comité par un vote lors de la prochaine Assemblée générale. La personne peut également choisir de ne pas solliciter de siège au Comité, et d'autres candidats peuvent se présenter. Après l'élection, le candidat élu exerce le reste du mandat du Comité.
+Les vacances sont pourvues par des membres intérimaires du Comité, par cooptation par le Conseil consultatif en concertation avec le Médiateur ; la personne peut ensuite être confirmée comme membre à part entière du Comité par un vote lors de la prochaine Assemblée générale. La personne peut également choisir de ne pas solliciter de siège au Comité, et d'autres candidats peuvent se présenter. Après l'élection, le candidat élu exerce le reste du mandat du Comité.
 
 ## Compétence
 
