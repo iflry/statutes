@@ -102,3 +102,20 @@ Les décisions du CDA peuvent faire l'objet d'un recours auprès du Conseil cons
 
 ## Conservation des dossiers et transparence
 Le Secrétariat conserve des dossiers confidentiels des cas afin d'assurer la continuité institutionnelle. Le Médiateur est tenu de présenter un rapport aux organisations membres lors des Assemblées générales, sans révéler de noms ni d'informations sensibles.
+
+# Annexe 1 : Politique relative aux lanceurs d'alerte {.unnumbered}
+
+## Objet et champ d'application {.unnumbered}
+L'International Federation of Liberal Youth (IFLRY) s'engage à maintenir un environnement sûr, équitable et inclusif dans l'ensemble de ses activités. La présente Politique relative aux lanceurs d'alerte encourage les organisations membres, les membres individuels, les employés (à temps plein ou non), les membres du Bureau, les participants, les formateurs, les invités et toute autre personne prenant part à des activités ou à des espaces liés à l'IFLRY à faire part de leurs préoccupations sérieuses en interne, afin que l'IFLRY puisse traiter et corriger tout comportement inapproprié de manière rapide et efficace. Toute personne peut signaler des violations, avérées ou présumées, du Code de conduite de l'IFLRY ainsi que de tout statut, procédure ou règlement régissant le fonctionnement de l'organisation.
+
+Aux fins de la présente Politique, un lanceur d'alerte est toute personne qui, agissant à titre individuel et de bonne foi, soumet un signalement concernant : (i) une faute qui a été commise ou qui est peut-être en cours, ou (ii) une tentative de faute.
+
+## Normes de conduite {.unnumbered}
+Le Code de conduite et les statuts de l'IFLRY définissent les normes de comportement attendues et précisent clairement ce qui constitue un comportement interdit. Toute personne témoin ou victime d'un comportement contraire à ces normes est encouragée à le signaler immédiatement.
+
+La bonne foi de l'auteur d'un signalement est présumée jusqu'à preuve du contraire. Les représailles à l'encontre de toute personne qui fait part d'une préoccupation ou qui assiste un lanceur d'alerte sont strictement interdites et constituent elles-mêmes un comportement interdit. Il est interdit à quiconque d'user de sa position pour empêcher, dissuader ou décourager les personnes relevant du champ d'application de la présente Politique d'exercer leur droit, ou leur devoir, de signaler ou d'assister un lanceur d'alerte, ou de leur causer un préjudice pour l'avoir fait. Cette garantie est essentielle pour que la protection ne soit pas retirée lorsqu'un signalement s'avère par la suite inexact en raison d'une erreur commise de bonne foi. Toutefois, les allégations abusives, fausses ou malveillantes, en particulier celles fondées sciemment sur des informations fausses ou trompeuses, peuvent elles-mêmes faire l'objet d'une enquête.
+
+Les plaintes pour représailles comme les allégations de signalement abusif, faux ou malveillant sont examinées et traitées selon les procédures prévues à la section 10 du Code de conduite. Sans préjudice des garanties prévues par les procédures applicables, les droits fondamentaux de toute personne citée dans un signalement sont respectés tout au long de la procédure, y compris la présomption d'innocence, le droit d'être entendu et le droit à des voies de recours appropriées.
+
+## Procédure applicable {.unnumbered}
+Toutes les plaintes déposées ou tous les incidents signalés au titre de la présente politique sont traités conformément aux procédures prévues par le Code de conduite, les Statuts, le Règlement d'ordre intérieur et le Règlement interne de l'IFLRY.
