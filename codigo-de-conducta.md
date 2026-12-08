@@ -102,3 +102,20 @@ Las decisiones del CDA pueden recurrirse ante el Consejo Asesor (CA) y, si se co
 
 ## Conservación de registros y transparencia
 La Oficina mantendrá registros confidenciales de los casos para garantizar la continuidad institucional. Se espera que el Defensor presente un informe a las organizaciones miembros durante las Asambleas Generales sin revelar nombres ni información sensible.
+
+# Anexo 1: Política de protección de denunciantes {.unnumbered}
+
+## Objeto y ámbito de aplicación {.unnumbered}
+La International Federation of Liberal Youth (IFLRY) se compromete a mantener un entorno seguro, equitativo e inclusivo en todas sus actividades. La presente Política de protección de denunciantes anima a las organizaciones miembros, los miembros individuales, los empleados (a tiempo completo o no), los miembros del Bureau, los participantes, los formadores, los invitados y cualquier otra persona que participe en actividades o espacios vinculados a la IFLRY a plantear internamente sus preocupaciones graves, para que la IFLRY pueda abordar y corregir las conductas inapropiadas de manera oportuna y eficaz. Cualquier persona puede denunciar infracciones, o presuntas infracciones, del Código de Conducta de la IFLRY, así como de cualquier estatuto, procedimiento o reglamento que rija el funcionamiento de la organización.
+
+A efectos de la presente Política, se considera denunciante a toda persona que, actuando a título individual y de buena fe, presente una denuncia relativa a: (i) una conducta indebida que se haya producido o que pueda estar produciéndose, o (ii) una tentativa de conducta indebida.
+
+## Normas de conducta {.unnumbered}
+El Código de Conducta y los estatutos de la IFLRY establecen las normas de comportamiento esperadas y definen claramente qué constituye una conducta prohibida. Se anima a toda persona que presencie o sufra un comportamiento contrario a estas normas a denunciarlo de inmediato.
+
+Se presume la buena fe de quien denuncia, salvo prueba en contrario. Las represalias contra cualquier persona que plantee una preocupación o que asista a un denunciante están estrictamente prohibidas y se considerarán en sí mismas una conducta prohibida. Se prohíbe a cualquier persona utilizar su posición para impedir, disuadir o desalentar a las personas comprendidas en el ámbito de la presente Política de ejercer su derecho, o su deber, de denunciar o de asistir a un denunciante, o causarles un perjuicio por haberlo hecho. Esta garantía es esencial para que la protección no se retire cuando una denuncia resulte posteriormente inexacta debido a un error cometido de buena fe. No obstante, las alegaciones abusivas, falsas o malintencionadas, en particular las basadas a sabiendas en información falsa o engañosa, podrán ser a su vez objeto de investigación.
+
+Tanto las denuncias por represalias como las alegaciones de denuncias abusivas, falsas o malintencionadas se evaluarán y tratarán conforme a los procedimientos establecidos en la sección 10 del Código de Conducta. Sin perjuicio de las garantías previstas en los procedimientos aplicables, se respetarán durante todo el proceso los derechos fundamentales de cualquier persona mencionada en una denuncia, incluidos la presunción de inocencia, el derecho a ser oído y el derecho a vías de recurso adecuadas.
+
+## Procedimiento aplicable {.unnumbered}
+Todas las quejas presentadas o incidentes denunciados en virtud de la presente política se tramitarán conforme a los procedimientos establecidos en el Código de Conducta, los Estatutos, el Reglamento de Procedimiento y el Reglamento Interno de la IFLRY.

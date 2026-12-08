@@ -102,3 +102,20 @@ Decisions of the CDA may be appealed to the Advisory Council (AC) and if deemed 
 
 ## Record-Keeping and Transparency
 The office will maintain confidential records of cases for institutional continuity. The ombudsperson is expected to have a report for the member organisations during the general assemblies without revealing any names or sensitive information.
+
+# Annex 1: Whistleblower Policy {.unnumbered}
+
+## Purpose and Scope {.unnumbered}
+The International Federation of Liberal Youth (IFLRY) is committed to maintaining a safe, equitable, and inclusive environment across all its operations. This Whistleblower Policy encourages Member Organizations, individual members, employees (full-time or otherwise), Bureau Members, participants, trainers, guests, and any other individuals engaged in IFLRY-affiliated activities or spaces to raise serious concerns internally, so that IFLRY can address and correct inappropriate conduct in a timely and effective manner. Individuals may report violations, or suspected violations, of IFLRY's Code of Conduct, as well as any statutes, procedure, or regulations governing the organization’s operations.
+
+For the purposes of this Policy, a whistleblower is any person who, acting in an individual capacity and in good faith, submits a report concerning: (i) misconduct that has occurred or may be occurring, or (ii) attempted misconduct.
+
+## Standards of Conduct {.unnumbered}
+IFLRY’s Code of Conduct and governing statutes set out expected standards of behaviour and clearly define what constitutes prohibited conduct. Any person who witnesses, or is subjected to, behaviour that violates these standards is encouraged to report it immediately.
+
+Good faith in reporting is presumed unless proven otherwise. Retaliation against any person who reports a concern, or who assists a whistleblower, is strictly prohibited and shall itself be treated as prohibited conduct. It is forbidden for any person to use their position to prevent, dissuade, or discourage individuals within the scope of this Policy from exercising their right, or duty, to report or to assist a whistleblower, or to cause them detriment for having done so. This safeguard is essential to ensure that protection is not withdrawn where a report later proves inaccurate as a result of honest error. However, abusive, false, or malicious allegations, particularly those knowingly based on false or misleading information, may themselves be subject to investigation.
+
+Both retaliation complaints and allegations of abusive, false, or malicious reporting shall be assessed and addressed through the procedures laid down in Section 10 of the Code of Conduct. Notwithstanding the safeguards provided under the applicable procedures, the fundamental rights of any person named in a report shall be respected throughout the process, including the presumption of innocence, the right to be heard, and the right to appropriate remedies.
+
+## Governing Procedure {.unnumbered}
+All complaints made or incidents reported under this policy will be handled as per procedure/s outlined in IFLRY’s Code of Conduct, Statutes, Rules of Procedure, and Internal Regulations.
