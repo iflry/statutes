@@ -337,7 +337,7 @@ Le Comité fonde ses décisions sur les lignes directrices de comportement énon
 
 ## Sanctions
 
-Le Comité peut, de sa propre initiative, imposer des sanctions autres que l'exclusion aux membres des organisations membres ou à un participant à un événement officiel de l'IFLRY, et peut arbitrer tout conflit soumis à sa compétence pour autant que les deux parties concernées acceptent la procédure d'arbitrage proposée par le Comité. Le Comité se réserve le droit de prendre des décisions contraignantes à l'égard de toute personne impliquée dans l'IFLRY ; il ne peut toutefois pas exclure un membre du Bureau, se réservant uniquement le droit de le suspendre et de déposer une motion de défiance lors de la prochaine Assemblée générale. Cette suspension ne peut être annulée par le Bureau.
+Le Comité peut, de sa propre initiative, imposer des sanctions autres que l'exclusion aux membres des organisations membres ou à un participant à un événement officiel de l'IFLRY, et peut arbitrer tout conflit soumis à sa compétence pour autant que les deux parties concernées acceptent la procédure d'arbitrage proposée par le Comité. Le Comité se réserve le droit de prendre des décisions contraignantes à l'égard de toute personne impliquée dans l'IFLRY ; il ne peut toutefois pas exclure un membre du Bureau, se réservant uniquement le droit de le suspendre et de déposer une motion de défiance lors de la prochaine Assemblée générale. Toute décision de sanction prise par le Comité peut faire l'objet d'un recours auprès du CC par l'une des parties concernées par l'affaire. Le CC peut, s'il estime la plainte fondée, annuler la décision.
 
 ## Procédure interne
 

@@ -337,7 +337,7 @@ El comité basará sus decisiones en las directrices de conducta establecidas en
 
 ## Sanciones
 
-El comité podrá imponer por iniciativa propia sanciones distintas de la expulsión a miembros de organizaciones miembros o a un participante de un evento oficial de IFLRY, y podrá arbitrar cualquier conflicto sometido a su competencia siempre que las dos partes implicadas acepten el procedimiento de arbitraje propuesto por el comité. El comité se reserva el derecho a adoptar decisiones vinculantes respecto de cualquier persona vinculada a IFLRY; sin embargo, no puede expulsar a un miembro del Bureau, reservándose únicamente el derecho a suspenderlo y a presentar una moción de censura en la siguiente Asamblea General. Esta suspensión no puede ser revocada por el Bureau.
+El comité podrá imponer por iniciativa propia sanciones distintas de la expulsión a miembros de organizaciones miembros o a un participante de un evento oficial de IFLRY, y podrá arbitrar cualquier conflicto sometido a su competencia siempre que las dos partes implicadas acepten el procedimiento de arbitraje propuesto por el comité. El comité se reserva el derecho a adoptar decisiones vinculantes respecto de cualquier persona vinculada a IFLRY; sin embargo, no puede expulsar a un miembro del Bureau, reservándose únicamente el derecho a suspenderlo y a presentar una moción de censura en la siguiente Asamblea General. Cualquier decisión de sanción adoptada por el Comité puede ser recurrida ante el CA por una de las partes implicadas en el caso. El CA, si considera pertinente la reclamación, puede revocar la decisión.
 
 ## Procedimiento interno
 

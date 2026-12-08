@@ -345,7 +345,7 @@ The committee shall base its decisions based on the guidelines for behaviour out
 
 ## Sanctions 
 
-The committee may impose sanctions other than expulsion at its own initiative on members of member organisations or on a participant of an official IFLRY event, and may arbitrate any conflict submitted to its competence provided that the two parties concerned agree on the arbitration procedure proposed by the committee. The committee reserves the right to make binding decisions regarding any individual involved with IFLRY, however they are unable to expel a member of the Bureau, instead only reserving the right to suspend them as well as being able to table a motion of no confidence at the next General Assembly. This suspension cannot be overruled by the Bureau.
+The committee may impose sanctions other than expulsion at its own initiative on members of member organisations or on a participant of an official IFLRY event, and may arbitrate any conflict submitted to its competence provided that the two parties concerned agree on the arbitration procedure proposed by the committee. The committee reserves the right to make binding decisions regarding any individual involved with IFLRY, however they are unable to expel a member of the Bureau, instead only reserving the right to suspend them as well as being able to table a motion of no confidence at the next General Assembly. Any decision of sanctions made by the CDA can, by one of the parties involved in the case, be appealed to the AC. Who, if they find the complaint relevant, can overrule the decision.
 
 ## Internal Procedure
 
