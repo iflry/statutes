@@ -1,6 +1,6 @@
 ---
 title: Internal Regulations of the International Federation of Liberal Youth
-date: As adopted by the 58th General Assembly held in Taipei, Taiwan, 11th-14th June 2026.
+date: As adopted by the 59th General Assembly held in Budapest, Hungary, 27th-29th November 2026.
 ---
 
 # Membership {#mem}
